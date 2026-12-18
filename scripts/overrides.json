@@ -1,0 +1,3789 @@
+{
+ "reviewed": {
+  "1.1.1": "eth",
+  "1.2": "vlan",
+  "1.3": "qinq",
+  "1.4": "ppp",
+  "1.5": "pppoe",
+  "1.6.1": "hdlc",
+  "2.1": "mpls",
+  "3.1": "arp",
+  "3.2": "gre",
+  "3.3.1": "icmp",
+  "3.3.2": "icmp-echo",
+  "3.4.1": "icmpv6",
+  "3.4.2": "icmpv6-echo",
+  "3.5.1": "igmpv1",
+  "3.5.2": "igmpv2",
+  "3.6": "ipinip",
+  "3.7.1": "ah",
+  "3.7.2": "esp",
+  "3.9": "ipv4",
+  "3.10": "ipv6",
+  "3.13.1": "ospf",
+  "3.17": "vrrp",
+  "4.1": "tcp",
+  "4.2": "udp",
+  "4.3.1": "sctp",
+  "5.2": "bfd",
+  "5.3.1": "bgp",
+  "5.5": "dhcp",
+  "5.8": "dns",
+  "5.18": "rip",
+  "5.20": "ntp",
+  "5.28": "vxlan"
+ },
+ "vocabulary": [
+  "A",
+  "AA",
+  "ACK",
+  "ANCOUNT",
+  "ARCOUNT",
+  "ARP / RARP",
+  "Acknowledgment Number",
+  "Additional",
+  "Address",
+  "Address Mask",
+  "Address family identifier",
+  "Adver Int",
+  "Agent Address",
+  "Agreement",
+  "Answer",
+  "Area ID",
+  "AuType",
+  "Auth Type",
+  "Authentication",
+  "Authentication Data (1)",
+  "Authentication Data (2)",
+  "Authentication Header",
+  "Authenticator",
+  "Authenticator (optional)",
+  "Authority",
+  "BFD",
+  "BGP",
+  "BPDU Type",
+  "Bridge Identifier",
+  "Bridge Priority",
+  "C",
+  "CFI",
+  "CIST Bridge Identifier",
+  "CIST Port Identifier",
+  "CIST Remaining Hops",
+  "CIST Root Identifier",
+  "CIST Root Path Cost",
+  "CLP",
+  "CRC",
+  "CWR",
+  "Cell Loss Priority",
+  "Chaddr",
+  "Checksum",
+  "Checksum (optional)",
+  "Chunk #2 … #n",
+  "Chunk Flags",
+  "Chunk Length",
+  "Chunk Type",
+  "Chunk Value",
+  "Ciaddr",
+  "Class",
+  "Code",
+  "Command",
+  "Community",
+  "Configuration Name",
+  "Control",
+  "Control Field",
+  "Count",
+  "Count IPv4 Addrs",
+  "D",
+  "DHCP",
+  "DMAC",
+  "DNS",
+  "DSAP",
+  "Data",
+  "Data Offset",
+  "Data octets",
+  "Desired Min TX Interval",
+  "Dest Port",
+  "Destination Address",
+  "Destination IP Address",
+  "Destination Port",
+  "Destination Port Number",
+  "Detect Mult",
+  "Diag",
+  "Discarding",
+  "ECE",
+  "EXP",
+  "Encrypted Payload",
+  "Engine ID",
+  "Engine Type",
+  "Engine_Id",
+  "Engine_Type",
+  "Enterprise",
+  "Error Index",
+  "Error Pointer",
+  "Error Status",
+  "EtherType",
+  "Ethernet Address of Destination",
+  "Ethernet Address of Sender",
+  "Ethernet II",
+  "Extension Headers",
+  "F",
+  "FCS",
+  "FIN",
+  "File",
+  "Flag",
+  "Flags",
+  "Flow Label",
+  "Flow Sequence",
+  "Flow_Sequence",
+  "Forward Delay",
+  "Forwarding",
+  "Fragment Number",
+  "Fragment Offset",
+  "Frame",
+  "Frame Check Sequence",
+  "Frame Relay",
+  "Frame Type",
+  "GFC",
+  "GRE",
+  "Gateway Internet Address",
+  "Generic Flow Control",
+  "Generic Trap",
+  "Giaddr",
+  "Group Address",
+  "HEC",
+  "Hardware Length",
+  "Hardware Type",
+  "Header",
+  "Header Checksum",
+  "Header Error Control",
+  "Header Protocol Version",
+  "Hello",
+  "Hello Time",
+  "Hlen",
+  "Hop Limit",
+  "Hops",
+  "Htype",
+  "ICMP",
+  "ICMP Echo",
+  "ICMPv6",
+  "ICMPv6 Echo",
+  "ICV",
+  "ID",
+  "IGMPv1",
+  "IGMPv2",
+  "IHL",
+  "IP Address",
+  "IP Address (1)",
+  "IP Address (n)",
+  "IP Address of Destination",
+  "IP Address of Sender",
+  "IP Header",
+  "IP Version",
+  "IP in IP",
+  "IP over HDLC",
+  "IPSec AH",
+  "IPSec ESP",
+  "IPv4",
+  "IPv6",
+  "Identification",
+  "Identifier",
+  "Information",
+  "Information Elements",
+  "Information Field",
+  "Inner CFI",
+  "Inner IPv4 Packet",
+  "Inner PRI",
+  "Inner TPID",
+  "Inner VID",
+  "Integrity Check Value-ICV",
+  "Inter Frame Gap",
+  "Internet Header",
+  "Internet Timestamp",
+  "Key",
+  "Key ID",
+  "Key Length",
+  "LEN/ETYPE",
+  "LSR ID",
+  "Label",
+  "Label Request Message ID",
+  "Label Space ID",
+  "Label value",
+  "Leap Indicator",
+  "Learning",
+  "Length",
+  "Length/Type",
+  "Local Priority",
+  "Loose Source Route",
+  "M",
+  "MPLS",
+  "MST Config ID Format Selector",
+  "MTU",
+  "Marker",
+  "Max Age",
+  "Max Resp Time",
+  "Maximum Age",
+  "Message Age",
+  "Message Body",
+  "Message ID",
+  "Message Length",
+  "Message Type",
+  "Metric",
+  "Mode",
+  "Must be zero",
+  "My Discriminator",
+  "NSCOUNT",
+  "NS_ID",
+  "NTP",
+  "Next Header",
+  "Next Hop",
+  "Num",
+  "OP",
+  "OSPF",
+  "Op",
+  "Op Code",
+  "Opcode",
+  "Options",
+  "Organization Code",
+  "Original Timestamp",
+  "Originate Timestamp",
+  "Outer CFI",
+  "Outer PRI",
+  "Outer TPID",
+  "Outer VID",
+  "P",
+  "PAYLOAD",
+  "PDU",
+  "PDU Length",
+  "PDU Type",
+  "PPP",
+  "PPPoE",
+  "PRI",
+  "PSH",
+  "PTI",
+  "Packet Length",
+  "Packet length",
+  "Pad Length",
+  "Padding",
+  "Parameter",
+  "Parameters",
+  "Path Cost",
+  "Payload",
+  "Payload Data",
+  "Payload Data1",
+  "Payload Len",
+  "Payload Length",
+  "Payload Type Identifier",
+  "Pointer",
+  "Poll Interval",
+  "Port Identifier",
+  "Port Number",
+  "Port Priority",
+  "Preamble",
+  "Precision",
+  "Priority",
+  "Proposal",
+  "Protocol",
+  "Protocol Identifier",
+  "Protocol Length",
+  "Protocol Type",
+  "Protocol Version Identifier",
+  "QDCOUNT",
+  "QR",
+  "QinQ",
+  "Question",
+  "RA",
+  "RCODE",
+  "RD",
+  "RESERVED",
+  "RIP-1",
+  "RST",
+  "Receive Timestamp",
+  "Record Route",
+  "Reference Identifier",
+  "Reference Timestamp",
+  "Register Time",
+  "Request ID",
+  "Required Min Echo RX Interval",
+  "Required Min RX Interval",
+  "Reserved",
+  "Reserved0",
+  "Reserved1",
+  "Reserved1 (optional)",
+  "Reserved_1",
+  "Reserved_2",
+  "Response",
+  "Return Code",
+  "Revision Level",
+  "Root Delay",
+  "Root Dispersion",
+  "Root Identifier",
+  "Root Path Cost",
+  "Route Entries",
+  "Route Entries ×n",
+  "Route Tag",
+  "Router ID",
+  "Routing Control",
+  "S",
+  "SCTP",
+  "SDU",
+  "SFD",
+  "SMAC",
+  "SSAP",
+  "SYN",
+  "Sample Count",
+  "Sampling Rate",
+  "Secs",
+  "Security",
+  "Security Parameters Index",
+  "Security Parameters Index (SPI)",
+  "Sequence Number",
+  "Sequence Number Field",
+  "Session ID",
+  "Siaddr",
+  "Sname",
+  "Source Address",
+  "Source ID",
+  "Source IP Address",
+  "Source Port",
+  "Source Port Number",
+  "Specific Trap",
+  "Sta",
+  "Stratum",
+  "Stream Identifier",
+  "Strict Source Route",
+  "Sub-TLV",
+  "Subnet Mask",
+  "Superseded",
+  "Synchronization",
+  "SysUptime",
+  "TC",
+  "TCP",
+  "TID",
+  "TLV",
+  "TPID",
+  "TTL",
+  "Time Stamp",
+  "Time to Live",
+  "Topology Change",
+  "Total Length",
+  "Traffic Class",
+  "Trailer",
+  "Transmit Timestamp",
+  "Type",
+  "Type of Service",
+  "Type/Length",
+  "UDP",
+  "UDP Checksum",
+  "UDP Length",
+  "URG",
+  "Unix Nsecs",
+  "Unix Secs",
+  "Unix_Nsecs",
+  "Unix_Secs",
+  "Unused",
+  "Urgent Pointer",
+  "User Data",
+  "VCI",
+  "VID",
+  "VLAN",
+  "VN",
+  "VPI",
+  "VRRPv2",
+  "VXLAN",
+  "VXLAN Flags",
+  "VXLAN Network Identifier",
+  "Value",
+  "Variable Bindings",
+  "Ver",
+  "Verification Tag",
+  "Vers",
+  "Version",
+  "Version 1 Length",
+  "Version 3 Length",
+  "Virtual Channel Identifier",
+  "Virtual Path Identifier",
+  "Virtual Rtr ID",
+  "Window",
+  "Xid",
+  "Yiaddr",
+  "Your Discriminator",
+  "Z"
+ ],
+ "3.15.2": {
+  "fields": [
+   {
+    "name": "PIM Ver",
+    "rename": "Version",
+    "bits": 4,
+    "cn": "PIM 版本",
+    "desc": "PIM 版本，值为 2。"
+   },
+   {
+    "name": "Type",
+    "bits": 4,
+    "cn": "消息类型",
+    "desc": "PIM 消息类型。"
+   },
+   {
+    "name": "Reserved",
+    "bits": 8,
+    "cn": "保留",
+    "desc": "保留字段，发送时置 0，接收时忽略。"
+   },
+   {
+    "name": "Checksum",
+    "bits": 16,
+    "cn": "校验和",
+    "desc": "PIM 消息的校验和。"
+   },
+   {
+    "name": "OptionType",
+    "bits": 8,
+    "cn": "选项类型",
+    "desc": "Hello 选项的类型。"
+   },
+   {
+    "name": "OptionLength",
+    "bits": 8,
+    "cn": "选项长度",
+    "desc": "选项值的字节数。"
+   },
+   {
+    "name": "OptionValue",
+    "variable": true,
+    "cn": "选项值",
+    "desc": "选项内容，可携带多个选项。"
+   }
+  ],
+  "encodedVariable": true,
+  "summary": "PIM Hello 消息用于邻居发现与保活，携带一个或多个 TLV 选项。"
+ },
+ "3.15.3": {
+  "fields": [
+   {
+    "name": "PIM Ver",
+    "rename": "Version",
+    "bits": 4,
+    "cn": "PIM 版本",
+    "desc": "PIM 版本，值为 2。"
+   },
+   {
+    "name": "Type",
+    "bits": 4,
+    "cn": "消息类型",
+    "desc": "PIM 消息类型。"
+   },
+   {
+    "name": "Reserved",
+    "bits": 8,
+    "cn": "保留",
+    "desc": "保留字段，发送时置 0，接收时忽略。"
+   },
+   {
+    "name": "Checksum",
+    "bits": 16,
+    "cn": "校验和",
+    "desc": "PIM 消息的校验和。"
+   },
+   {
+    "name": "B",
+    "bits": 1,
+    "cn": "边界标志",
+    "desc": "边界路由器标志。"
+   },
+   {
+    "name": "N",
+    "bits": 1,
+    "cn": "空寄存器标志",
+    "desc": "Null-Register 标志。"
+   },
+   {
+    "name": "Reserved2",
+    "rename": "Reserved",
+    "bits": 30,
+    "cn": "保留",
+    "desc": "保留字段，发送时置 0。"
+   },
+   {
+    "name": "Encapsulated Multicast Data",
+    "variable": true,
+    "cn": "封装的多播数据",
+    "desc": "Register 消息携带的组播数据报文。"
+   }
+  ],
+  "encodedVariable": true,
+  "summary": "PIM Register 消息由源端 DR 发送，用于向 RP 注册组播源。"
+ },
+ "3.15.4": {
+  "fields": [
+   {
+    "name": "PIM Ver",
+    "rename": "Version",
+    "bits": 4,
+    "cn": "PIM 版本",
+    "desc": "PIM 版本，值为 2。"
+   },
+   {
+    "name": "Type",
+    "bits": 4,
+    "cn": "消息类型",
+    "desc": "PIM 消息类型。"
+   },
+   {
+    "name": "Reserved",
+    "bits": 8,
+    "cn": "保留",
+    "desc": "保留字段，发送时置 0，接收时忽略。"
+   },
+   {
+    "name": "Checksum",
+    "bits": 16,
+    "cn": "校验和",
+    "desc": "PIM 消息的校验和。"
+   }
+  ],
+  "encodedVariable": true,
+  "summary": "PIM Register-Stop 消息由 RP 发送，用于停止接收注册报文。"
+ },
+ "3.15.5": {
+  "fields": [
+   {
+    "name": "PIM Ver",
+    "rename": "Version",
+    "bits": 4,
+    "cn": "PIM 版本",
+    "desc": "PIM 版本，值为 2。"
+   },
+   {
+    "name": "Type",
+    "bits": 4,
+    "cn": "消息类型",
+    "desc": "PIM 消息类型。"
+   },
+   {
+    "name": "Reserved",
+    "bits": 8,
+    "cn": "保留",
+    "desc": "保留字段，发送时置 0，接收时忽略。"
+   },
+   {
+    "name": "Checksum",
+    "bits": 16,
+    "cn": "校验和",
+    "desc": "PIM 消息的校验和。"
+   },
+   {
+    "name": "Num groups",
+    "bits": 8,
+    "cn": "组数量",
+    "desc": "报文中携带的组播组数量。"
+   },
+   {
+    "name": "Holdtime",
+    "bits": 16,
+    "cn": "保持时间",
+    "desc": "Join/Prune 信息的保持时间，单位为秒。"
+   },
+   {
+    "name": "Number of Joined Sources",
+    "bits": 16,
+    "cn": "加入源数量",
+    "desc": "该组下加入的源地址数量。"
+   },
+   {
+    "name": "Number of Pruned Sources",
+    "bits": 16,
+    "cn": "剪枝源数量",
+    "desc": "该组下剪枝的源地址数量。"
+   }
+  ],
+  "encodedVariable": true,
+  "summary": "PIM Join/Prune 消息用于加入或离开组播分发树。"
+ },
+ "3.15.6": {
+  "fields": [
+   {
+    "name": "PIM Ver",
+    "rename": "Version",
+    "bits": 4,
+    "cn": "PIM 版本",
+    "desc": "PIM 版本，值为 2。"
+   },
+   {
+    "name": "Type",
+    "bits": 4,
+    "cn": "消息类型",
+    "desc": "PIM 消息类型。"
+   },
+   {
+    "name": "Reserved",
+    "bits": 8,
+    "cn": "保留",
+    "desc": "保留字段，发送时置 0，接收时忽略。"
+   },
+   {
+    "name": "Checksum",
+    "bits": 16,
+    "cn": "校验和",
+    "desc": "PIM 消息的校验和。"
+   },
+   {
+    "name": "Num groups",
+    "bits": 8,
+    "cn": "组数量",
+    "desc": "报文中携带的组播组数量。"
+   },
+   {
+    "name": "Holdtime",
+    "bits": 16,
+    "cn": "保持时间",
+    "desc": "保持时间，单位为秒。"
+   },
+   {
+    "name": "Number of Joined Sources",
+    "bits": 16,
+    "cn": "加入源数量",
+    "desc": "该组下加入的源地址数量。"
+   },
+   {
+    "name": "Number of Pruned Sources",
+    "bits": 16,
+    "cn": "剪枝源数量",
+    "desc": "该组下剪枝的源地址数量。"
+   }
+  ],
+  "encodedVariable": true,
+  "summary": "PIM Graft 与 Graft-Ack 消息用于在 RPT 上重新加入组播分发树。"
+ },
+ "3.15.8": {
+  "fields": [
+   {
+    "name": "PIM Ver",
+    "rename": "Version",
+    "bits": 4,
+    "cn": "PIM 版本",
+    "desc": "PIM 版本，值为 2。"
+   },
+   {
+    "name": "Type",
+    "bits": 4,
+    "cn": "消息类型",
+    "desc": "PIM 消息类型。"
+   },
+   {
+    "name": "Reserved",
+    "bits": 8,
+    "cn": "保留",
+    "desc": "保留字段，发送时置 0，接收时忽略。"
+   },
+   {
+    "name": "Checksum",
+    "bits": 16,
+    "cn": "校验和",
+    "desc": "PIM 消息的校验和。"
+   },
+   {
+    "name": "R",
+    "bits": 1,
+    "cn": "RPT 标志",
+    "desc": "置 1 表示使用 RPT。"
+   },
+   {
+    "name": "Metric Preference",
+    "bits": 32,
+    "cn": "度量优先级",
+    "desc": "到组播源的度量优先级。"
+   },
+   {
+    "name": "Metric",
+    "bits": 32,
+    "cn": "度量值",
+    "desc": "到组播源的度量值。"
+   }
+  ],
+  "encodedVariable": true,
+  "summary": "PIM Assert 消息用于在多台路由器之间选举转发者。"
+ },
+ "3.15.9": {
+  "fields": [
+   {
+    "name": "PIM Ver",
+    "rename": "Version",
+    "bits": 4,
+    "cn": "PIM 版本",
+    "desc": "PIM 版本，值为 2。"
+   },
+   {
+    "name": "Type",
+    "bits": 4,
+    "cn": "消息类型",
+    "desc": "PIM 消息类型。"
+   },
+   {
+    "name": "Reserved",
+    "bits": 8,
+    "cn": "保留",
+    "desc": "保留字段，发送时置 0，接收时忽略。"
+   },
+   {
+    "name": "Checksum",
+    "bits": 16,
+    "cn": "校验和",
+    "desc": "PIM 消息的校验和。"
+   },
+   {
+    "name": "Prefix-cnt",
+    "bits": 8,
+    "cn": "前缀数量",
+    "desc": "报文中携带的组播组地址数量。"
+   },
+   {
+    "name": "Priority",
+    "bits": 8,
+    "cn": "优先级",
+    "desc": "该 RP 的优先级。"
+   },
+   {
+    "name": "Holdtime",
+    "bits": 16,
+    "cn": "保持时间",
+    "desc": "该 RP 信息的保持时间，单位为秒。"
+   }
+  ],
+  "encodedVariable": true,
+  "summary": "PIM C-RP Advertisement 消息由 RP 发送，用于向 BSR 通告候选 RP 信息。"
+ },
+ "3.15.7": {
+  "summary": "PIM Bootstrap 消息由 BSR 发送，用于向全网通告候选 RP 集合。",
+  "replace": true,
+  "fields": [
+   {
+    "name": "Version",
+    "bits": 4,
+    "cn": "PIM 版本",
+    "desc": "PIM 版本，值为 2。"
+   },
+   {
+    "name": "Type",
+    "bits": 4,
+    "cn": "消息类型",
+    "desc": "PIM 消息类型，Bootstrap 为 4。"
+   },
+   {
+    "name": "Reserved",
+    "bits": 8,
+    "cn": "保留",
+    "desc": "保留字段，发送时置 0，接收时忽略。"
+   },
+   {
+    "name": "Checksum",
+    "bits": 16,
+    "cn": "校验和",
+    "desc": "PIM 消息的校验和。"
+   },
+   {
+    "name": "Fragment Tag",
+    "bits": 16,
+    "cn": "分片标签",
+    "desc": "用于区分同一 Bootstrap 消息的不同分片。"
+   },
+   {
+    "name": "Hash Mask Len",
+    "bits": 8,
+    "cn": "哈希掩码长度",
+    "desc": "哈希掩码的长度。"
+   },
+   {
+    "name": "BSR-priority",
+    "bits": 8,
+    "cn": "BSR 优先级",
+    "desc": "发送该消息的 BSR 的优先级。"
+   },
+   {
+    "name": "BSR-Address (Encoded-Unicast format)",
+    "variable": true,
+    "value": "编码格式，长度可变",
+    "cn": "BSR 地址",
+    "desc": "PIM 编码地址格式，长度可变；IPv4 单播地址通常为 6 字节。"
+   },
+   {
+    "name": "Group Address 1 (Encoded-Group format)",
+    "variable": true,
+    "value": "编码格式，长度可变",
+    "cn": "组地址 1",
+    "desc": "PIM 编码地址格式，长度可变；IPv4 单播地址通常为 6 字节。"
+   },
+   {
+    "name": "RP-Count",
+    "bits": 8,
+    "cn": "RP 数量",
+    "desc": "该组对应的候选 RP 数量。"
+   },
+   {
+    "name": "Frag RP-Cnt(M)",
+    "bits": 4,
+    "cn": "本分片 RP 数量",
+    "desc": "本分片中携带的 RP 数量。"
+   },
+   {
+    "name": "Reserved",
+    "bits": 4,
+    "cn": "保留",
+    "desc": "保留字段。"
+   },
+   {
+    "name": "RP-address [1] (Encoded-Unicast format)",
+    "variable": true,
+    "value": "编码格式，长度可变",
+    "cn": "RP 地址 1",
+    "desc": "PIM 编码地址格式，长度可变；IPv4 单播地址通常为 6 字节。"
+   },
+   {
+    "name": "RP-holdtime [1]",
+    "bits": 16,
+    "cn": "RP 保持时间 1",
+    "desc": "该 RP 信息的保持时间，单位为秒。"
+   },
+   {
+    "name": "RP-Priority [1]",
+    "bits": 8,
+    "cn": "RP 优先级 1",
+    "desc": "该 RP 的优先级。"
+   },
+   {
+    "name": "Reserved",
+    "bits": 8,
+    "cn": "保留",
+    "desc": "保留字段。"
+   },
+   {
+    "name": "RP-address [M] (Encoded-Unicast format)",
+    "variable": true,
+    "value": "编码格式，长度可变",
+    "cn": "RP 地址 M",
+    "desc": "PIM 编码地址格式，长度可变；IPv4 单播地址通常为 6 字节。"
+   },
+   {
+    "name": "RP-holdtime [M]",
+    "bits": 16,
+    "cn": "RP 保持时间 M",
+    "desc": "该 RP 信息的保持时间，单位为秒。"
+   },
+   {
+    "name": "RP-Priority [M]",
+    "bits": 8,
+    "cn": "RP 优先级 M",
+    "desc": "该 RP 的优先级。"
+   },
+   {
+    "name": "Reserved",
+    "bits": 8,
+    "cn": "保留",
+    "desc": "保留字段。"
+   },
+   {
+    "name": "Group Address K (Encoded-Group format)",
+    "variable": true,
+    "value": "编码格式，长度可变",
+    "cn": "组地址 K",
+    "desc": "PIM 编码地址格式，长度可变；IPv4 单播地址通常为 6 字节。"
+   },
+   {
+    "name": "RP-Count",
+    "bits": 8,
+    "cn": "RP 数量",
+    "desc": "该组对应的候选 RP 数量。"
+   },
+   {
+    "name": "Frag RP-Cnt(M)",
+    "bits": 4,
+    "cn": "本分片 RP 数量",
+    "desc": "本分片中携带的 RP 数量。"
+   },
+   {
+    "name": "Reserved",
+    "bits": 4,
+    "cn": "保留",
+    "desc": "保留字段。"
+   },
+   {
+    "name": "RP-address [1] (Encoded-Unicast format)",
+    "variable": true,
+    "value": "编码格式，长度可变",
+    "cn": "RP 地址 1",
+    "desc": "PIM 编码地址格式，长度可变；IPv4 单播地址通常为 6 字节。"
+   },
+   {
+    "name": "RP-holdtime [1]",
+    "bits": 16,
+    "cn": "RP 保持时间 1",
+    "desc": "该 RP 信息的保持时间，单位为秒。"
+   },
+   {
+    "name": "RP-Priority [1]",
+    "bits": 8,
+    "cn": "RP 优先级 1",
+    "desc": "该 RP 的优先级。"
+   },
+   {
+    "name": "Reserved",
+    "bits": 8,
+    "cn": "保留",
+    "desc": "保留字段。"
+   },
+   {
+    "name": "RP-address [N] (Encoded-Unicast format)",
+    "variable": true,
+    "value": "编码格式，长度可变",
+    "cn": "RP 地址 N",
+    "desc": "PIM 编码地址格式，长度可变；IPv4 单播地址通常为 6 字节。"
+   },
+   {
+    "name": "RP-holdtime [N]",
+    "bits": 16,
+    "cn": "RP 保持时间 N",
+    "desc": "该 RP 信息的保持时间，单位为秒。"
+   },
+   {
+    "name": "RP-Priority [N]",
+    "bits": 8,
+    "cn": "RP 优先级 N",
+    "desc": "该 RP 的优先级。"
+   },
+   {
+    "name": "Reserved",
+    "bits": 8,
+    "cn": "保留",
+    "desc": "保留字段。"
+   }
+  ]
+ },
+ "5.13.2": {
+  "rules": [
+   {
+    "match": "\\(0x[0-9a-fA-F]{4}\\)$",
+    "index": 0,
+    "set": {
+     "rename": "Message Type",
+     "bits": 15,
+     "cn": "消息类型",
+     "desc": "U 比特（1 比特）加消息类型码（15 比特），括号内为类型码。"
+    }
+   },
+   {
+    "match": "(TLV|\\(0x[0-9a-fA-F]{4}\\)$)",
+    "set": {
+     "bits": 16,
+     "cn": "TLV 类型",
+     "desc": "TLV 类型码，括号内为取值。"
+    }
+   }
+  ],
+  "fields": [
+   {
+    "name": "Message Length",
+    "bits": 16,
+    "cn": "消息长度",
+    "desc": "消息长度，单位为字节。"
+   },
+   {
+    "name": "Message ID",
+    "bits": 32,
+    "cn": "消息标识",
+    "desc": "消息标识符。"
+   },
+   {
+    "name": "Length",
+    "bits": 16,
+    "cn": "TLV 长度",
+    "desc": "TLV 的长度，单位为字节。"
+   },
+   {
+    "name": "Hold Time",
+    "bits": 16,
+    "cn": "保持时间",
+    "desc": "Hello 保持时间，单位为秒。"
+   },
+   {
+    "name": "T",
+    "bits": 1,
+    "cn": "Targeted Hello",
+    "desc": "置 1 表示为远端 Hello。"
+   },
+   {
+    "name": "R",
+    "bits": 1,
+    "cn": "请求发送",
+    "desc": "置 1 表示请求对端发送。"
+   },
+   {
+    "name": "Reserved",
+    "bits": 14,
+    "cn": "保留",
+    "desc": "保留字段，发送时置 0。"
+   },
+   {
+    "name": "Protocol Version",
+    "bits": 16,
+    "cn": "协议版本",
+    "desc": "LDP 协议版本号。"
+   },
+   {
+    "name": "KeepAlive Time",
+    "bits": 16,
+    "cn": "保活时间",
+    "desc": "保活时间，单位为秒。"
+   },
+   {
+    "name": "A",
+    "bits": 1,
+    "cn": "标签通告方式",
+    "desc": "标签通告方式标志。"
+   },
+   {
+    "name": "D",
+    "bits": 1,
+    "cn": "环路检测",
+    "desc": "环路检测标志。"
+   },
+   {
+    "name": "PVLim",
+    "bits": 8,
+    "cn": "路径向量限制",
+    "desc": "路径向量 TLV 的最大长度。"
+   },
+   {
+    "name": "Max PDU Length",
+    "bits": 16,
+    "cn": "最大 PDU 长度",
+    "desc": "接收方支持的最大 PDU 长度。"
+   },
+   {
+    "name": "Receiver LDP Identifier",
+    "bits": 48,
+    "cn": "接收方 LDP 标识",
+    "desc": "接收方的 LSR ID 与标签空间 ID。"
+   },
+   {
+    "name": "Address Family",
+    "bits": 16,
+    "cn": "地址族",
+    "desc": "地址族标识。"
+   },
+   {
+    "name": "Addresses",
+    "variable": true,
+    "cn": "地址列表",
+    "desc": "地址列表，长度可变。"
+   },
+   {
+    "name": "FEC Element(1)",
+    "variable": true,
+    "cn": "FEC 元素 1",
+    "desc": "FEC 元素，长度可变。"
+   },
+   {
+    "name": "FEC Element(n)",
+    "variable": true,
+    "cn": "FEC 元素 n",
+    "desc": "FEC 元素，长度可变。"
+   },
+   {
+    "name": "Optional Parameters",
+    "variable": true,
+    "cn": "可选参数",
+    "desc": "可选参数，长度可变。"
+   }
+  ],
+  "append": false
+ },
+ "5.13.3": {
+  "rules": [
+   {
+    "match": "\\(0x[0-9a-fA-F]{4}\\)$",
+    "index": 0,
+    "set": {
+     "rename": "Message Type",
+     "bits": 15,
+     "cn": "消息类型",
+     "desc": "U 比特（1 比特）加消息类型码（15 比特），括号内为类型码。"
+    }
+   },
+   {
+    "match": "(TLV|\\(0x[0-9a-fA-F]{4}\\)$)",
+    "set": {
+     "bits": 16,
+     "cn": "TLV 类型",
+     "desc": "TLV 类型码，括号内为取值。"
+    }
+   }
+  ],
+  "fields": [
+   {
+    "name": "Message Length",
+    "bits": 16,
+    "cn": "消息长度",
+    "desc": "消息长度，单位为字节。"
+   },
+   {
+    "name": "Message ID",
+    "bits": 32,
+    "cn": "消息标识",
+    "desc": "消息标识符。"
+   },
+   {
+    "name": "Length",
+    "bits": 16,
+    "cn": "TLV 长度",
+    "desc": "TLV 的长度，单位为字节。"
+   },
+   {
+    "name": "Hold Time",
+    "bits": 16,
+    "cn": "保持时间",
+    "desc": "Hello 保持时间，单位为秒。"
+   },
+   {
+    "name": "T",
+    "bits": 1,
+    "cn": "Targeted Hello",
+    "desc": "置 1 表示为远端 Hello。"
+   },
+   {
+    "name": "R",
+    "bits": 1,
+    "cn": "请求发送",
+    "desc": "置 1 表示请求对端发送。"
+   },
+   {
+    "name": "Reserved",
+    "bits": 14,
+    "cn": "保留",
+    "desc": "保留字段，发送时置 0。"
+   },
+   {
+    "name": "Protocol Version",
+    "bits": 16,
+    "cn": "协议版本",
+    "desc": "LDP 协议版本号。"
+   },
+   {
+    "name": "KeepAlive Time",
+    "bits": 16,
+    "cn": "保活时间",
+    "desc": "保活时间，单位为秒。"
+   },
+   {
+    "name": "A",
+    "bits": 1,
+    "cn": "标签通告方式",
+    "desc": "标签通告方式标志。"
+   },
+   {
+    "name": "D",
+    "bits": 1,
+    "cn": "环路检测",
+    "desc": "环路检测标志。"
+   },
+   {
+    "name": "PVLim",
+    "bits": 8,
+    "cn": "路径向量限制",
+    "desc": "路径向量 TLV 的最大长度。"
+   },
+   {
+    "name": "Max PDU Length",
+    "bits": 16,
+    "cn": "最大 PDU 长度",
+    "desc": "接收方支持的最大 PDU 长度。"
+   },
+   {
+    "name": "Receiver LDP Identifier",
+    "bits": 48,
+    "cn": "接收方 LDP 标识",
+    "desc": "接收方的 LSR ID 与标签空间 ID。"
+   },
+   {
+    "name": "Address Family",
+    "bits": 16,
+    "cn": "地址族",
+    "desc": "地址族标识。"
+   },
+   {
+    "name": "Addresses",
+    "variable": true,
+    "cn": "地址列表",
+    "desc": "地址列表，长度可变。"
+   },
+   {
+    "name": "FEC Element(1)",
+    "variable": true,
+    "cn": "FEC 元素 1",
+    "desc": "FEC 元素，长度可变。"
+   },
+   {
+    "name": "FEC Element(n)",
+    "variable": true,
+    "cn": "FEC 元素 n",
+    "desc": "FEC 元素，长度可变。"
+   },
+   {
+    "name": "Optional Parameters",
+    "variable": true,
+    "cn": "可选参数",
+    "desc": "可选参数，长度可变。"
+   }
+  ],
+  "append": false
+ },
+ "5.13.4": {
+  "rules": [
+   {
+    "match": "\\(0x[0-9a-fA-F]{4}\\)$",
+    "index": 0,
+    "set": {
+     "rename": "Message Type",
+     "bits": 15,
+     "cn": "消息类型",
+     "desc": "U 比特（1 比特）加消息类型码（15 比特），括号内为类型码。"
+    }
+   },
+   {
+    "match": "(TLV|\\(0x[0-9a-fA-F]{4}\\)$)",
+    "set": {
+     "bits": 16,
+     "cn": "TLV 类型",
+     "desc": "TLV 类型码，括号内为取值。"
+    }
+   }
+  ],
+  "fields": [
+   {
+    "name": "Message Length",
+    "bits": 16,
+    "cn": "消息长度",
+    "desc": "消息长度，单位为字节。"
+   },
+   {
+    "name": "Message ID",
+    "bits": 32,
+    "cn": "消息标识",
+    "desc": "消息标识符。"
+   },
+   {
+    "name": "Length",
+    "bits": 16,
+    "cn": "TLV 长度",
+    "desc": "TLV 的长度，单位为字节。"
+   },
+   {
+    "name": "Hold Time",
+    "bits": 16,
+    "cn": "保持时间",
+    "desc": "Hello 保持时间，单位为秒。"
+   },
+   {
+    "name": "T",
+    "bits": 1,
+    "cn": "Targeted Hello",
+    "desc": "置 1 表示为远端 Hello。"
+   },
+   {
+    "name": "R",
+    "bits": 1,
+    "cn": "请求发送",
+    "desc": "置 1 表示请求对端发送。"
+   },
+   {
+    "name": "Reserved",
+    "bits": 14,
+    "cn": "保留",
+    "desc": "保留字段，发送时置 0。"
+   },
+   {
+    "name": "Protocol Version",
+    "bits": 16,
+    "cn": "协议版本",
+    "desc": "LDP 协议版本号。"
+   },
+   {
+    "name": "KeepAlive Time",
+    "bits": 16,
+    "cn": "保活时间",
+    "desc": "保活时间，单位为秒。"
+   },
+   {
+    "name": "A",
+    "bits": 1,
+    "cn": "标签通告方式",
+    "desc": "标签通告方式标志。"
+   },
+   {
+    "name": "D",
+    "bits": 1,
+    "cn": "环路检测",
+    "desc": "环路检测标志。"
+   },
+   {
+    "name": "PVLim",
+    "bits": 8,
+    "cn": "路径向量限制",
+    "desc": "路径向量 TLV 的最大长度。"
+   },
+   {
+    "name": "Max PDU Length",
+    "bits": 16,
+    "cn": "最大 PDU 长度",
+    "desc": "接收方支持的最大 PDU 长度。"
+   },
+   {
+    "name": "Receiver LDP Identifier",
+    "bits": 48,
+    "cn": "接收方 LDP 标识",
+    "desc": "接收方的 LSR ID 与标签空间 ID。"
+   },
+   {
+    "name": "Address Family",
+    "bits": 16,
+    "cn": "地址族",
+    "desc": "地址族标识。"
+   },
+   {
+    "name": "Addresses",
+    "variable": true,
+    "cn": "地址列表",
+    "desc": "地址列表，长度可变。"
+   },
+   {
+    "name": "FEC Element(1)",
+    "variable": true,
+    "cn": "FEC 元素 1",
+    "desc": "FEC 元素，长度可变。"
+   },
+   {
+    "name": "FEC Element(n)",
+    "variable": true,
+    "cn": "FEC 元素 n",
+    "desc": "FEC 元素，长度可变。"
+   },
+   {
+    "name": "Optional Parameters",
+    "variable": true,
+    "cn": "可选参数",
+    "desc": "可选参数，长度可变。"
+   }
+  ],
+  "append": false
+ },
+ "5.13.5": {
+  "rules": [
+   {
+    "match": "\\(0x[0-9a-fA-F]{4}\\)$",
+    "index": 0,
+    "set": {
+     "rename": "Message Type",
+     "bits": 15,
+     "cn": "消息类型",
+     "desc": "U 比特（1 比特）加消息类型码（15 比特），括号内为类型码。"
+    }
+   },
+   {
+    "match": "(TLV|\\(0x[0-9a-fA-F]{4}\\)$)",
+    "set": {
+     "bits": 16,
+     "cn": "TLV 类型",
+     "desc": "TLV 类型码，括号内为取值。"
+    }
+   }
+  ],
+  "fields": [
+   {
+    "name": "Message Length",
+    "bits": 16,
+    "cn": "消息长度",
+    "desc": "消息长度，单位为字节。"
+   },
+   {
+    "name": "Message ID",
+    "bits": 32,
+    "cn": "消息标识",
+    "desc": "消息标识符。"
+   },
+   {
+    "name": "Length",
+    "bits": 16,
+    "cn": "TLV 长度",
+    "desc": "TLV 的长度，单位为字节。"
+   },
+   {
+    "name": "Hold Time",
+    "bits": 16,
+    "cn": "保持时间",
+    "desc": "Hello 保持时间，单位为秒。"
+   },
+   {
+    "name": "T",
+    "bits": 1,
+    "cn": "Targeted Hello",
+    "desc": "置 1 表示为远端 Hello。"
+   },
+   {
+    "name": "R",
+    "bits": 1,
+    "cn": "请求发送",
+    "desc": "置 1 表示请求对端发送。"
+   },
+   {
+    "name": "Reserved",
+    "bits": 14,
+    "cn": "保留",
+    "desc": "保留字段，发送时置 0。"
+   },
+   {
+    "name": "Protocol Version",
+    "bits": 16,
+    "cn": "协议版本",
+    "desc": "LDP 协议版本号。"
+   },
+   {
+    "name": "KeepAlive Time",
+    "bits": 16,
+    "cn": "保活时间",
+    "desc": "保活时间，单位为秒。"
+   },
+   {
+    "name": "A",
+    "bits": 1,
+    "cn": "标签通告方式",
+    "desc": "标签通告方式标志。"
+   },
+   {
+    "name": "D",
+    "bits": 1,
+    "cn": "环路检测",
+    "desc": "环路检测标志。"
+   },
+   {
+    "name": "PVLim",
+    "bits": 8,
+    "cn": "路径向量限制",
+    "desc": "路径向量 TLV 的最大长度。"
+   },
+   {
+    "name": "Max PDU Length",
+    "bits": 16,
+    "cn": "最大 PDU 长度",
+    "desc": "接收方支持的最大 PDU 长度。"
+   },
+   {
+    "name": "Receiver LDP Identifier",
+    "bits": 48,
+    "cn": "接收方 LDP 标识",
+    "desc": "接收方的 LSR ID 与标签空间 ID。"
+   },
+   {
+    "name": "Address Family",
+    "bits": 16,
+    "cn": "地址族",
+    "desc": "地址族标识。"
+   },
+   {
+    "name": "Addresses",
+    "variable": true,
+    "cn": "地址列表",
+    "desc": "地址列表，长度可变。"
+   },
+   {
+    "name": "FEC Element(1)",
+    "variable": true,
+    "cn": "FEC 元素 1",
+    "desc": "FEC 元素，长度可变。"
+   },
+   {
+    "name": "FEC Element(n)",
+    "variable": true,
+    "cn": "FEC 元素 n",
+    "desc": "FEC 元素，长度可变。"
+   },
+   {
+    "name": "Optional Parameters",
+    "variable": true,
+    "cn": "可选参数",
+    "desc": "可选参数，长度可变。"
+   }
+  ],
+  "append": false
+ },
+ "5.13.6": {
+  "rules": [
+   {
+    "match": "\\(0x[0-9a-fA-F]{4}\\)$",
+    "index": 0,
+    "set": {
+     "rename": "Message Type",
+     "bits": 15,
+     "cn": "消息类型",
+     "desc": "U 比特（1 比特）加消息类型码（15 比特），括号内为类型码。"
+    }
+   },
+   {
+    "match": "(TLV|\\(0x[0-9a-fA-F]{4}\\)$)",
+    "set": {
+     "bits": 16,
+     "cn": "TLV 类型",
+     "desc": "TLV 类型码，括号内为取值。"
+    }
+   }
+  ],
+  "fields": [
+   {
+    "name": "Message Length",
+    "bits": 16,
+    "cn": "消息长度",
+    "desc": "消息长度，单位为字节。"
+   },
+   {
+    "name": "Message ID",
+    "bits": 32,
+    "cn": "消息标识",
+    "desc": "消息标识符。"
+   },
+   {
+    "name": "Length",
+    "bits": 16,
+    "cn": "TLV 长度",
+    "desc": "TLV 的长度，单位为字节。"
+   },
+   {
+    "name": "Hold Time",
+    "bits": 16,
+    "cn": "保持时间",
+    "desc": "Hello 保持时间，单位为秒。"
+   },
+   {
+    "name": "T",
+    "bits": 1,
+    "cn": "Targeted Hello",
+    "desc": "置 1 表示为远端 Hello。"
+   },
+   {
+    "name": "R",
+    "bits": 1,
+    "cn": "请求发送",
+    "desc": "置 1 表示请求对端发送。"
+   },
+   {
+    "name": "Reserved",
+    "bits": 14,
+    "cn": "保留",
+    "desc": "保留字段，发送时置 0。"
+   },
+   {
+    "name": "Protocol Version",
+    "bits": 16,
+    "cn": "协议版本",
+    "desc": "LDP 协议版本号。"
+   },
+   {
+    "name": "KeepAlive Time",
+    "bits": 16,
+    "cn": "保活时间",
+    "desc": "保活时间，单位为秒。"
+   },
+   {
+    "name": "A",
+    "bits": 1,
+    "cn": "标签通告方式",
+    "desc": "标签通告方式标志。"
+   },
+   {
+    "name": "D",
+    "bits": 1,
+    "cn": "环路检测",
+    "desc": "环路检测标志。"
+   },
+   {
+    "name": "PVLim",
+    "bits": 8,
+    "cn": "路径向量限制",
+    "desc": "路径向量 TLV 的最大长度。"
+   },
+   {
+    "name": "Max PDU Length",
+    "bits": 16,
+    "cn": "最大 PDU 长度",
+    "desc": "接收方支持的最大 PDU 长度。"
+   },
+   {
+    "name": "Receiver LDP Identifier",
+    "bits": 48,
+    "cn": "接收方 LDP 标识",
+    "desc": "接收方的 LSR ID 与标签空间 ID。"
+   },
+   {
+    "name": "Address Family",
+    "bits": 16,
+    "cn": "地址族",
+    "desc": "地址族标识。"
+   },
+   {
+    "name": "Addresses",
+    "variable": true,
+    "cn": "地址列表",
+    "desc": "地址列表，长度可变。"
+   },
+   {
+    "name": "FEC Element(1)",
+    "variable": true,
+    "cn": "FEC 元素 1",
+    "desc": "FEC 元素，长度可变。"
+   },
+   {
+    "name": "FEC Element(n)",
+    "variable": true,
+    "cn": "FEC 元素 n",
+    "desc": "FEC 元素，长度可变。"
+   },
+   {
+    "name": "Optional Parameters",
+    "variable": true,
+    "cn": "可选参数",
+    "desc": "可选参数，长度可变。"
+   }
+  ],
+  "append": false
+ },
+ "5.13.7": {
+  "rules": [
+   {
+    "match": "\\(0x[0-9a-fA-F]{4}\\)$",
+    "index": 0,
+    "set": {
+     "rename": "Message Type",
+     "bits": 15,
+     "cn": "消息类型",
+     "desc": "U 比特（1 比特）加消息类型码（15 比特），括号内为类型码。"
+    }
+   },
+   {
+    "match": "(TLV|\\(0x[0-9a-fA-F]{4}\\)$)",
+    "set": {
+     "bits": 16,
+     "cn": "TLV 类型",
+     "desc": "TLV 类型码，括号内为取值。"
+    }
+   }
+  ],
+  "fields": [
+   {
+    "name": "Message Length",
+    "bits": 16,
+    "cn": "消息长度",
+    "desc": "消息长度，单位为字节。"
+   },
+   {
+    "name": "Message ID",
+    "bits": 32,
+    "cn": "消息标识",
+    "desc": "消息标识符。"
+   },
+   {
+    "name": "Length",
+    "bits": 16,
+    "cn": "TLV 长度",
+    "desc": "TLV 的长度，单位为字节。"
+   },
+   {
+    "name": "Hold Time",
+    "bits": 16,
+    "cn": "保持时间",
+    "desc": "Hello 保持时间，单位为秒。"
+   },
+   {
+    "name": "T",
+    "bits": 1,
+    "cn": "Targeted Hello",
+    "desc": "置 1 表示为远端 Hello。"
+   },
+   {
+    "name": "R",
+    "bits": 1,
+    "cn": "请求发送",
+    "desc": "置 1 表示请求对端发送。"
+   },
+   {
+    "name": "Reserved",
+    "bits": 14,
+    "cn": "保留",
+    "desc": "保留字段，发送时置 0。"
+   },
+   {
+    "name": "Protocol Version",
+    "bits": 16,
+    "cn": "协议版本",
+    "desc": "LDP 协议版本号。"
+   },
+   {
+    "name": "KeepAlive Time",
+    "bits": 16,
+    "cn": "保活时间",
+    "desc": "保活时间，单位为秒。"
+   },
+   {
+    "name": "A",
+    "bits": 1,
+    "cn": "标签通告方式",
+    "desc": "标签通告方式标志。"
+   },
+   {
+    "name": "D",
+    "bits": 1,
+    "cn": "环路检测",
+    "desc": "环路检测标志。"
+   },
+   {
+    "name": "PVLim",
+    "bits": 8,
+    "cn": "路径向量限制",
+    "desc": "路径向量 TLV 的最大长度。"
+   },
+   {
+    "name": "Max PDU Length",
+    "bits": 16,
+    "cn": "最大 PDU 长度",
+    "desc": "接收方支持的最大 PDU 长度。"
+   },
+   {
+    "name": "Receiver LDP Identifier",
+    "bits": 48,
+    "cn": "接收方 LDP 标识",
+    "desc": "接收方的 LSR ID 与标签空间 ID。"
+   },
+   {
+    "name": "Address Family",
+    "bits": 16,
+    "cn": "地址族",
+    "desc": "地址族标识。"
+   },
+   {
+    "name": "Addresses",
+    "variable": true,
+    "cn": "地址列表",
+    "desc": "地址列表，长度可变。"
+   },
+   {
+    "name": "FEC Element(1)",
+    "variable": true,
+    "cn": "FEC 元素 1",
+    "desc": "FEC 元素，长度可变。"
+   },
+   {
+    "name": "FEC Element(n)",
+    "variable": true,
+    "cn": "FEC 元素 n",
+    "desc": "FEC 元素，长度可变。"
+   },
+   {
+    "name": "Optional Parameters",
+    "variable": true,
+    "cn": "可选参数",
+    "desc": "可选参数，长度可变。"
+   }
+  ],
+  "append": false
+ },
+ "5.13.8": {
+  "rules": [
+   {
+    "match": "\\(0x[0-9a-fA-F]{4}\\)$",
+    "index": 0,
+    "set": {
+     "rename": "Message Type",
+     "bits": 15,
+     "cn": "消息类型",
+     "desc": "U 比特（1 比特）加消息类型码（15 比特），括号内为类型码。"
+    }
+   },
+   {
+    "match": "(TLV|\\(0x[0-9a-fA-F]{4}\\)$)",
+    "set": {
+     "bits": 16,
+     "cn": "TLV 类型",
+     "desc": "TLV 类型码，括号内为取值。"
+    }
+   }
+  ],
+  "fields": [
+   {
+    "name": "Message Length",
+    "bits": 16,
+    "cn": "消息长度",
+    "desc": "消息长度，单位为字节。"
+   },
+   {
+    "name": "Message ID",
+    "bits": 32,
+    "cn": "消息标识",
+    "desc": "消息标识符。"
+   },
+   {
+    "name": "Length",
+    "bits": 16,
+    "cn": "TLV 长度",
+    "desc": "TLV 的长度，单位为字节。"
+   },
+   {
+    "name": "Hold Time",
+    "bits": 16,
+    "cn": "保持时间",
+    "desc": "Hello 保持时间，单位为秒。"
+   },
+   {
+    "name": "T",
+    "bits": 1,
+    "cn": "Targeted Hello",
+    "desc": "置 1 表示为远端 Hello。"
+   },
+   {
+    "name": "R",
+    "bits": 1,
+    "cn": "请求发送",
+    "desc": "置 1 表示请求对端发送。"
+   },
+   {
+    "name": "Reserved",
+    "bits": 14,
+    "cn": "保留",
+    "desc": "保留字段，发送时置 0。"
+   },
+   {
+    "name": "Protocol Version",
+    "bits": 16,
+    "cn": "协议版本",
+    "desc": "LDP 协议版本号。"
+   },
+   {
+    "name": "KeepAlive Time",
+    "bits": 16,
+    "cn": "保活时间",
+    "desc": "保活时间，单位为秒。"
+   },
+   {
+    "name": "A",
+    "bits": 1,
+    "cn": "标签通告方式",
+    "desc": "标签通告方式标志。"
+   },
+   {
+    "name": "D",
+    "bits": 1,
+    "cn": "环路检测",
+    "desc": "环路检测标志。"
+   },
+   {
+    "name": "PVLim",
+    "bits": 8,
+    "cn": "路径向量限制",
+    "desc": "路径向量 TLV 的最大长度。"
+   },
+   {
+    "name": "Max PDU Length",
+    "bits": 16,
+    "cn": "最大 PDU 长度",
+    "desc": "接收方支持的最大 PDU 长度。"
+   },
+   {
+    "name": "Receiver LDP Identifier",
+    "bits": 48,
+    "cn": "接收方 LDP 标识",
+    "desc": "接收方的 LSR ID 与标签空间 ID。"
+   },
+   {
+    "name": "Address Family",
+    "bits": 16,
+    "cn": "地址族",
+    "desc": "地址族标识。"
+   },
+   {
+    "name": "Addresses",
+    "variable": true,
+    "cn": "地址列表",
+    "desc": "地址列表，长度可变。"
+   },
+   {
+    "name": "FEC Element(1)",
+    "variable": true,
+    "cn": "FEC 元素 1",
+    "desc": "FEC 元素，长度可变。"
+   },
+   {
+    "name": "FEC Element(n)",
+    "variable": true,
+    "cn": "FEC 元素 n",
+    "desc": "FEC 元素，长度可变。"
+   },
+   {
+    "name": "Optional Parameters",
+    "variable": true,
+    "cn": "可选参数",
+    "desc": "可选参数，长度可变。"
+   }
+  ],
+  "append": false
+ },
+ "5.13.9": {
+  "rules": [
+   {
+    "match": "\\(0x[0-9a-fA-F]{4}\\)$",
+    "index": 0,
+    "set": {
+     "rename": "Message Type",
+     "bits": 15,
+     "cn": "消息类型",
+     "desc": "U 比特（1 比特）加消息类型码（15 比特），括号内为类型码。"
+    }
+   },
+   {
+    "match": "(TLV|\\(0x[0-9a-fA-F]{4}\\)$)",
+    "set": {
+     "bits": 16,
+     "cn": "TLV 类型",
+     "desc": "TLV 类型码，括号内为取值。"
+    }
+   }
+  ],
+  "fields": [
+   {
+    "name": "Message Length",
+    "bits": 16,
+    "cn": "消息长度",
+    "desc": "消息长度，单位为字节。"
+   },
+   {
+    "name": "Message ID",
+    "bits": 32,
+    "cn": "消息标识",
+    "desc": "消息标识符。"
+   },
+   {
+    "name": "Length",
+    "bits": 16,
+    "cn": "TLV 长度",
+    "desc": "TLV 的长度，单位为字节。"
+   },
+   {
+    "name": "Hold Time",
+    "bits": 16,
+    "cn": "保持时间",
+    "desc": "Hello 保持时间，单位为秒。"
+   },
+   {
+    "name": "T",
+    "bits": 1,
+    "cn": "Targeted Hello",
+    "desc": "置 1 表示为远端 Hello。"
+   },
+   {
+    "name": "R",
+    "bits": 1,
+    "cn": "请求发送",
+    "desc": "置 1 表示请求对端发送。"
+   },
+   {
+    "name": "Reserved",
+    "bits": 14,
+    "cn": "保留",
+    "desc": "保留字段，发送时置 0。"
+   },
+   {
+    "name": "Protocol Version",
+    "bits": 16,
+    "cn": "协议版本",
+    "desc": "LDP 协议版本号。"
+   },
+   {
+    "name": "KeepAlive Time",
+    "bits": 16,
+    "cn": "保活时间",
+    "desc": "保活时间，单位为秒。"
+   },
+   {
+    "name": "A",
+    "bits": 1,
+    "cn": "标签通告方式",
+    "desc": "标签通告方式标志。"
+   },
+   {
+    "name": "D",
+    "bits": 1,
+    "cn": "环路检测",
+    "desc": "环路检测标志。"
+   },
+   {
+    "name": "PVLim",
+    "bits": 8,
+    "cn": "路径向量限制",
+    "desc": "路径向量 TLV 的最大长度。"
+   },
+   {
+    "name": "Max PDU Length",
+    "bits": 16,
+    "cn": "最大 PDU 长度",
+    "desc": "接收方支持的最大 PDU 长度。"
+   },
+   {
+    "name": "Receiver LDP Identifier",
+    "bits": 48,
+    "cn": "接收方 LDP 标识",
+    "desc": "接收方的 LSR ID 与标签空间 ID。"
+   },
+   {
+    "name": "Address Family",
+    "bits": 16,
+    "cn": "地址族",
+    "desc": "地址族标识。"
+   },
+   {
+    "name": "Addresses",
+    "variable": true,
+    "cn": "地址列表",
+    "desc": "地址列表，长度可变。"
+   },
+   {
+    "name": "FEC Element(1)",
+    "variable": true,
+    "cn": "FEC 元素 1",
+    "desc": "FEC 元素，长度可变。"
+   },
+   {
+    "name": "FEC Element(n)",
+    "variable": true,
+    "cn": "FEC 元素 n",
+    "desc": "FEC 元素，长度可变。"
+   },
+   {
+    "name": "Optional Parameters",
+    "variable": true,
+    "cn": "可选参数",
+    "desc": "可选参数，长度可变。"
+   }
+  ],
+  "append": false
+ },
+ "5.13.10": {
+  "rules": [
+   {
+    "match": "\\(0x[0-9a-fA-F]{4}\\)$",
+    "index": 0,
+    "set": {
+     "rename": "Message Type",
+     "bits": 15,
+     "cn": "消息类型",
+     "desc": "U 比特（1 比特）加消息类型码（15 比特），括号内为类型码。"
+    }
+   },
+   {
+    "match": "(TLV|\\(0x[0-9a-fA-F]{4}\\)$)",
+    "set": {
+     "bits": 16,
+     "cn": "TLV 类型",
+     "desc": "TLV 类型码，括号内为取值。"
+    }
+   }
+  ],
+  "fields": [
+   {
+    "name": "Message Length",
+    "bits": 16,
+    "cn": "消息长度",
+    "desc": "消息长度，单位为字节。"
+   },
+   {
+    "name": "Message ID",
+    "bits": 32,
+    "cn": "消息标识",
+    "desc": "消息标识符。"
+   },
+   {
+    "name": "Length",
+    "bits": 16,
+    "cn": "TLV 长度",
+    "desc": "TLV 的长度，单位为字节。"
+   },
+   {
+    "name": "Hold Time",
+    "bits": 16,
+    "cn": "保持时间",
+    "desc": "Hello 保持时间，单位为秒。"
+   },
+   {
+    "name": "T",
+    "bits": 1,
+    "cn": "Targeted Hello",
+    "desc": "置 1 表示为远端 Hello。"
+   },
+   {
+    "name": "R",
+    "bits": 1,
+    "cn": "请求发送",
+    "desc": "置 1 表示请求对端发送。"
+   },
+   {
+    "name": "Reserved",
+    "bits": 14,
+    "cn": "保留",
+    "desc": "保留字段，发送时置 0。"
+   },
+   {
+    "name": "Protocol Version",
+    "bits": 16,
+    "cn": "协议版本",
+    "desc": "LDP 协议版本号。"
+   },
+   {
+    "name": "KeepAlive Time",
+    "bits": 16,
+    "cn": "保活时间",
+    "desc": "保活时间，单位为秒。"
+   },
+   {
+    "name": "A",
+    "bits": 1,
+    "cn": "标签通告方式",
+    "desc": "标签通告方式标志。"
+   },
+   {
+    "name": "D",
+    "bits": 1,
+    "cn": "环路检测",
+    "desc": "环路检测标志。"
+   },
+   {
+    "name": "PVLim",
+    "bits": 8,
+    "cn": "路径向量限制",
+    "desc": "路径向量 TLV 的最大长度。"
+   },
+   {
+    "name": "Max PDU Length",
+    "bits": 16,
+    "cn": "最大 PDU 长度",
+    "desc": "接收方支持的最大 PDU 长度。"
+   },
+   {
+    "name": "Receiver LDP Identifier",
+    "bits": 48,
+    "cn": "接收方 LDP 标识",
+    "desc": "接收方的 LSR ID 与标签空间 ID。"
+   },
+   {
+    "name": "Address Family",
+    "bits": 16,
+    "cn": "地址族",
+    "desc": "地址族标识。"
+   },
+   {
+    "name": "Addresses",
+    "variable": true,
+    "cn": "地址列表",
+    "desc": "地址列表，长度可变。"
+   },
+   {
+    "name": "FEC Element(1)",
+    "variable": true,
+    "cn": "FEC 元素 1",
+    "desc": "FEC 元素，长度可变。"
+   },
+   {
+    "name": "FEC Element(n)",
+    "variable": true,
+    "cn": "FEC 元素 n",
+    "desc": "FEC 元素，长度可变。"
+   },
+   {
+    "name": "Optional Parameters",
+    "variable": true,
+    "cn": "可选参数",
+    "desc": "可选参数，长度可变。"
+   }
+  ],
+  "append": false
+ },
+ "5.13.11": {
+  "rules": [
+   {
+    "match": "\\(0x[0-9a-fA-F]{4}\\)$",
+    "index": 0,
+    "set": {
+     "rename": "Message Type",
+     "bits": 15,
+     "cn": "消息类型",
+     "desc": "U 比特（1 比特）加消息类型码（15 比特），括号内为类型码。"
+    }
+   },
+   {
+    "match": "(TLV|\\(0x[0-9a-fA-F]{4}\\)$)",
+    "set": {
+     "bits": 16,
+     "cn": "TLV 类型",
+     "desc": "TLV 类型码，括号内为取值。"
+    }
+   }
+  ],
+  "fields": [
+   {
+    "name": "Message Length",
+    "bits": 16,
+    "cn": "消息长度",
+    "desc": "消息长度，单位为字节。"
+   },
+   {
+    "name": "Message ID",
+    "bits": 32,
+    "cn": "消息标识",
+    "desc": "消息标识符。"
+   },
+   {
+    "name": "Length",
+    "bits": 16,
+    "cn": "TLV 长度",
+    "desc": "TLV 的长度，单位为字节。"
+   },
+   {
+    "name": "Hold Time",
+    "bits": 16,
+    "cn": "保持时间",
+    "desc": "Hello 保持时间，单位为秒。"
+   },
+   {
+    "name": "T",
+    "bits": 1,
+    "cn": "Targeted Hello",
+    "desc": "置 1 表示为远端 Hello。"
+   },
+   {
+    "name": "R",
+    "bits": 1,
+    "cn": "请求发送",
+    "desc": "置 1 表示请求对端发送。"
+   },
+   {
+    "name": "Reserved",
+    "bits": 14,
+    "cn": "保留",
+    "desc": "保留字段，发送时置 0。"
+   },
+   {
+    "name": "Protocol Version",
+    "bits": 16,
+    "cn": "协议版本",
+    "desc": "LDP 协议版本号。"
+   },
+   {
+    "name": "KeepAlive Time",
+    "bits": 16,
+    "cn": "保活时间",
+    "desc": "保活时间，单位为秒。"
+   },
+   {
+    "name": "A",
+    "bits": 1,
+    "cn": "标签通告方式",
+    "desc": "标签通告方式标志。"
+   },
+   {
+    "name": "D",
+    "bits": 1,
+    "cn": "环路检测",
+    "desc": "环路检测标志。"
+   },
+   {
+    "name": "PVLim",
+    "bits": 8,
+    "cn": "路径向量限制",
+    "desc": "路径向量 TLV 的最大长度。"
+   },
+   {
+    "name": "Max PDU Length",
+    "bits": 16,
+    "cn": "最大 PDU 长度",
+    "desc": "接收方支持的最大 PDU 长度。"
+   },
+   {
+    "name": "Receiver LDP Identifier",
+    "bits": 48,
+    "cn": "接收方 LDP 标识",
+    "desc": "接收方的 LSR ID 与标签空间 ID。"
+   },
+   {
+    "name": "Address Family",
+    "bits": 16,
+    "cn": "地址族",
+    "desc": "地址族标识。"
+   },
+   {
+    "name": "Addresses",
+    "variable": true,
+    "cn": "地址列表",
+    "desc": "地址列表，长度可变。"
+   },
+   {
+    "name": "FEC Element(1)",
+    "variable": true,
+    "cn": "FEC 元素 1",
+    "desc": "FEC 元素，长度可变。"
+   },
+   {
+    "name": "FEC Element(n)",
+    "variable": true,
+    "cn": "FEC 元素 n",
+    "desc": "FEC 元素，长度可变。"
+   },
+   {
+    "name": "Optional Parameters",
+    "variable": true,
+    "cn": "可选参数",
+    "desc": "可选参数，长度可变。"
+   }
+  ],
+  "append": false
+ },
+ "5.13.12": {
+  "rules": [
+   {
+    "match": "\\(0x[0-9a-fA-F]{4}\\)$",
+    "index": 0,
+    "set": {
+     "rename": "Message Type",
+     "bits": 15,
+     "cn": "消息类型",
+     "desc": "U 比特（1 比特）加消息类型码（15 比特），括号内为类型码。"
+    }
+   },
+   {
+    "match": "(TLV|\\(0x[0-9a-fA-F]{4}\\)$)",
+    "set": {
+     "bits": 16,
+     "cn": "TLV 类型",
+     "desc": "TLV 类型码，括号内为取值。"
+    }
+   }
+  ],
+  "fields": [
+   {
+    "name": "Message Length",
+    "bits": 16,
+    "cn": "消息长度",
+    "desc": "消息长度，单位为字节。"
+   },
+   {
+    "name": "Message ID",
+    "bits": 32,
+    "cn": "消息标识",
+    "desc": "消息标识符。"
+   },
+   {
+    "name": "Length",
+    "bits": 16,
+    "cn": "TLV 长度",
+    "desc": "TLV 的长度，单位为字节。"
+   },
+   {
+    "name": "Hold Time",
+    "bits": 16,
+    "cn": "保持时间",
+    "desc": "Hello 保持时间，单位为秒。"
+   },
+   {
+    "name": "T",
+    "bits": 1,
+    "cn": "Targeted Hello",
+    "desc": "置 1 表示为远端 Hello。"
+   },
+   {
+    "name": "R",
+    "bits": 1,
+    "cn": "请求发送",
+    "desc": "置 1 表示请求对端发送。"
+   },
+   {
+    "name": "Reserved",
+    "bits": 14,
+    "cn": "保留",
+    "desc": "保留字段，发送时置 0。"
+   },
+   {
+    "name": "Protocol Version",
+    "bits": 16,
+    "cn": "协议版本",
+    "desc": "LDP 协议版本号。"
+   },
+   {
+    "name": "KeepAlive Time",
+    "bits": 16,
+    "cn": "保活时间",
+    "desc": "保活时间，单位为秒。"
+   },
+   {
+    "name": "A",
+    "bits": 1,
+    "cn": "标签通告方式",
+    "desc": "标签通告方式标志。"
+   },
+   {
+    "name": "D",
+    "bits": 1,
+    "cn": "环路检测",
+    "desc": "环路检测标志。"
+   },
+   {
+    "name": "PVLim",
+    "bits": 8,
+    "cn": "路径向量限制",
+    "desc": "路径向量 TLV 的最大长度。"
+   },
+   {
+    "name": "Max PDU Length",
+    "bits": 16,
+    "cn": "最大 PDU 长度",
+    "desc": "接收方支持的最大 PDU 长度。"
+   },
+   {
+    "name": "Receiver LDP Identifier",
+    "bits": 48,
+    "cn": "接收方 LDP 标识",
+    "desc": "接收方的 LSR ID 与标签空间 ID。"
+   },
+   {
+    "name": "Address Family",
+    "bits": 16,
+    "cn": "地址族",
+    "desc": "地址族标识。"
+   },
+   {
+    "name": "Addresses",
+    "variable": true,
+    "cn": "地址列表",
+    "desc": "地址列表，长度可变。"
+   },
+   {
+    "name": "FEC Element(1)",
+    "variable": true,
+    "cn": "FEC 元素 1",
+    "desc": "FEC 元素，长度可变。"
+   },
+   {
+    "name": "FEC Element(n)",
+    "variable": true,
+    "cn": "FEC 元素 n",
+    "desc": "FEC 元素，长度可变。"
+   },
+   {
+    "name": "Optional Parameters",
+    "variable": true,
+    "cn": "可选参数",
+    "desc": "可选参数，长度可变。"
+   }
+  ],
+  "append": false
+ },
+ "5.14.1": {
+  "fields": [
+   {
+    "name": "Type",
+    "bits": 8,
+    "cn": "消息类型",
+    "desc": "MSDP 消息类型。"
+   },
+   {
+    "name": "Length",
+    "bits": 16,
+    "cn": "消息长度",
+    "desc": "消息总长度，单位为字节。"
+   },
+   {
+    "name": "Entry Count",
+    "bits": 8,
+    "cn": "表项数量",
+    "desc": "报文中携带的 (S, G) 表项数量。"
+   },
+   {
+    "name": "RP Address",
+    "bits": 32,
+    "cn": "RP 地址",
+    "desc": "发起该消息的 RP 的地址。"
+   },
+   {
+    "name": "(S, G) Entry [1]",
+    "bits": 64,
+    "cn": "(S, G) 表项 1",
+    "desc": "源地址（4 字节）加组地址（4 字节）。"
+   },
+   {
+    "name": "(S, G) Entry [n]",
+    "variable": true,
+    "cn": "(S, G) 表项 n",
+    "desc": "其余 (S, G) 表项，每个 8 字节。"
+   }
+  ],
+  "append": false
+ },
+ "5.14.2": {
+  "fields": [
+   {
+    "name": "Type",
+    "bits": 8,
+    "cn": "消息类型",
+    "desc": "MSDP 消息类型。"
+   },
+   {
+    "name": "Length",
+    "bits": 16,
+    "cn": "消息长度",
+    "desc": "消息总长度，单位为字节。"
+   },
+   {
+    "name": "Entry Count",
+    "bits": 8,
+    "cn": "表项数量",
+    "desc": "报文中携带的 (S, G) 表项数量。"
+   },
+   {
+    "name": "RP Address",
+    "bits": 32,
+    "cn": "RP 地址",
+    "desc": "发起该消息的 RP 的地址。"
+   },
+   {
+    "name": "(S, G) Entry [1]",
+    "bits": 64,
+    "cn": "(S, G) 表项 1",
+    "desc": "源地址（4 字节）加组地址（4 字节）。"
+   },
+   {
+    "name": "(S, G) Entry [n]",
+    "variable": true,
+    "cn": "(S, G) 表项 n",
+    "desc": "其余 (S, G) 表项，每个 8 字节。"
+   }
+  ],
+  "append": false
+ },
+ "5.14.3": {
+  "fields": [
+   {
+    "name": "Type",
+    "bits": 8,
+    "cn": "消息类型",
+    "desc": "MSDP 消息类型。"
+   },
+   {
+    "name": "Length",
+    "bits": 16,
+    "cn": "消息长度",
+    "desc": "消息总长度，单位为字节。"
+   },
+   {
+    "name": "Entry Count",
+    "bits": 8,
+    "cn": "表项数量",
+    "desc": "报文中携带的 (S, G) 表项数量。"
+   },
+   {
+    "name": "RP Address",
+    "bits": 32,
+    "cn": "RP 地址",
+    "desc": "发起该消息的 RP 的地址。"
+   },
+   {
+    "name": "(S, G) Entry [1]",
+    "bits": 64,
+    "cn": "(S, G) 表项 1",
+    "desc": "源地址（4 字节）加组地址（4 字节）。"
+   },
+   {
+    "name": "(S, G) Entry [n]",
+    "variable": true,
+    "cn": "(S, G) 表项 n",
+    "desc": "其余 (S, G) 表项，每个 8 字节。"
+   }
+  ],
+  "append": false
+ },
+ "5.14.4": {
+  "fields": [
+   {
+    "name": "Type",
+    "bits": 8,
+    "cn": "消息类型",
+    "desc": "MSDP 消息类型。"
+   },
+   {
+    "name": "Length",
+    "bits": 16,
+    "cn": "消息长度",
+    "desc": "消息总长度，单位为字节。"
+   },
+   {
+    "name": "Entry Count",
+    "bits": 8,
+    "cn": "表项数量",
+    "desc": "报文中携带的 (S, G) 表项数量。"
+   },
+   {
+    "name": "RP Address",
+    "bits": 32,
+    "cn": "RP 地址",
+    "desc": "发起该消息的 RP 的地址。"
+   },
+   {
+    "name": "(S, G) Entry [1]",
+    "bits": 64,
+    "cn": "(S, G) 表项 1",
+    "desc": "源地址（4 字节）加组地址（4 字节）。"
+   },
+   {
+    "name": "(S, G) Entry [n]",
+    "variable": true,
+    "cn": "(S, G) 表项 n",
+    "desc": "其余 (S, G) 表项，每个 8 字节。"
+   }
+  ],
+  "append": false
+ },
+ "5.24.1": {
+  "replace": true,
+  "fields": [
+   {
+    "name": "IP Header",
+    "variable": true,
+    "cn": "IP 首部",
+    "desc": "承载 SNMP 报文的 IP 首部。"
+   },
+   {
+    "name": "UDP Header",
+    "bits": 64,
+    "cn": "UDP 首部",
+    "desc": "SNMP 使用 UDP 161（请求）与 162（Trap）端口。"
+   },
+   {
+    "name": "Version",
+    "bits": 8,
+    "cn": "版本",
+    "desc": "SNMP 版本，SNMPv1 报文该字段值为 0。"
+   },
+   {
+    "name": "Community",
+    "variable": true,
+    "cn": "团体名",
+    "desc": "用于 Agent 与 NMS 之间认证的字符串。"
+   },
+   {
+    "name": "SNMPv1 PDU",
+    "variable": true,
+    "cn": "SNMP PDU",
+    "desc": "SNMP 协议数据单元，包含 PDU 类型、请求标识符、错误状态、错误索引和变量绑定列表。"
+   }
+  ]
+ },
+ "5.24.2": {
+  "replace": true,
+  "fields": [
+   {
+    "name": "IP Header",
+    "variable": true,
+    "cn": "IP 首部",
+    "desc": "承载 SNMP 报文的 IP 首部。"
+   },
+   {
+    "name": "UDP Header",
+    "bits": 64,
+    "cn": "UDP 首部",
+    "desc": "SNMP 使用 UDP 161（请求）与 162（Trap）端口。"
+   },
+   {
+    "name": "Version",
+    "bits": 8,
+    "cn": "版本",
+    "desc": "SNMP 版本，SNMPv2c 报文该字段值为 1。"
+   },
+   {
+    "name": "Community",
+    "variable": true,
+    "cn": "团体名",
+    "desc": "用于 Agent 与 NMS 之间认证的字符串。"
+   },
+   {
+    "name": "SNMPv2c PDU",
+    "variable": true,
+    "cn": "SNMP PDU",
+    "desc": "SNMP 协议数据单元，包含 PDU 类型、请求标识符、错误状态、错误索引和变量绑定列表。"
+   }
+  ]
+ },
+ "5.24.3": {
+  "replace": true,
+  "fields": [
+   {
+    "name": "IP Header",
+    "variable": true,
+    "cn": "IP 首部",
+    "desc": "承载 SNMP 报文的 IP 首部。"
+   },
+   {
+    "name": "UDP Header",
+    "bits": 64,
+    "cn": "UDP 首部",
+    "desc": "SNMP 使用 UDP 161（请求）与 162（Trap）端口。"
+   },
+   {
+    "name": "Version",
+    "bits": 32,
+    "cn": "版本",
+    "desc": "msgVersion，SNMPv3 报文该字段值为 3。"
+   },
+   {
+    "name": "Header Data",
+    "variable": true,
+    "cn": "报头数据",
+    "desc": "msgGlobalData：msgID、msgMaxSize、msgFlags、msgSecurityModel。"
+   },
+   {
+    "name": "Security Parameters",
+    "variable": true,
+    "cn": "安全参数",
+    "desc": "msgSecurityParameters：安全模型相关的认证与加密参数。"
+   },
+   {
+    "name": "Context Engine ID",
+    "variable": true,
+    "cn": "上下文引擎标识",
+    "desc": "SNMP 实体引擎标识。"
+   },
+   {
+    "name": "Context Name",
+    "variable": true,
+    "cn": "上下文名称",
+    "desc": "SNMP 上下文名称。"
+   },
+   {
+    "name": "SNMPv3 PDU",
+    "variable": true,
+    "cn": "SNMP PDU",
+    "desc": "SNMP 协议数据单元，包含 PDU 类型、请求标识符、错误状态、错误索引和变量绑定列表。"
+   }
+  ]
+ },
+ "5.25": {
+  "summary": "NETCONF 报文是基于 SSH 的 XML 文本消息，下面的字段是消息中的 XML 元素，长度可变。",
+  "fields": [
+   {
+    "name": "?",
+    "rename": "<?xml",
+    "cn": "XML 声明",
+    "desc": "XML 声明起始部分。"
+   },
+   {
+    "name": "version",
+    "variable": true
+   }
+  ]
+ },
+ "3.11": {
+  "fieldsFrom": "ipv4",
+  "fields": [
+   {
+    "name": "Protocol",
+    "value": "41"
+   },
+   {
+    "name": "IPv6 Header and Payload",
+    "variable": true,
+    "cn": "IPv6 报文",
+    "desc": "被封装的 IPv6 报文，6to4 隧道把 IPv6 报文封装在 IPv4 报文中，外层 Protocol 字段取 41。"
+   }
+  ]
+ },
+ "5.23.2.1": {
+  "summary": "IPv4 over SRv6 场景的转发报文封装：外层 IPv6 携带 SRH，内层为 IPv4 报文。",
+  "replace": true,
+  "fields": [
+   {
+    "name": "Ethernet Header",
+    "bits": 112,
+    "cn": "以太头",
+    "desc": "外层以太网首部。"
+   },
+   {
+    "name": "IPv6 Header",
+    "bits": 320,
+    "cn": "IPv6 首部",
+    "desc": "外层 IPv6 首部，携带 SRv6 段路由信息。"
+   },
+   {
+    "name": "SRH",
+    "variable": true,
+    "cn": "SRH 扩展头",
+    "desc": "Segment Routing Header 扩展头，携带段列表；SRv6 BE 场景可能没有该扩展头。"
+   },
+   {
+    "name": "IPv4 Header",
+    "bits": 160,
+    "cn": "IPv4 首部",
+    "desc": "内层 IPv4 首部。"
+   },
+   {
+    "name": "TCP/UDP Header",
+    "variable": true,
+    "cn": "传输层首部",
+    "desc": "TCP 或 UDP 首部。"
+   },
+   {
+    "name": "Payload",
+    "variable": true,
+    "cn": "负载",
+    "desc": "上层业务数据。"
+   }
+  ]
+ },
+ "5.23.2.2": {
+  "summary": "IPv6 over SRv6 场景的转发报文封装：外层 IPv6 携带 SRH，内层为 IPv6 报文。",
+  "replace": true,
+  "fields": [
+   {
+    "name": "Ethernet Header",
+    "bits": 112,
+    "cn": "以太头",
+    "desc": "外层以太网首部。"
+   },
+   {
+    "name": "IPv6 Header",
+    "bits": 320,
+    "cn": "IPv6 首部",
+    "desc": "外层 IPv6 首部，携带 SRv6 段路由信息。"
+   },
+   {
+    "name": "SRH",
+    "variable": true,
+    "cn": "SRH 扩展头",
+    "desc": "Segment Routing Header 扩展头，携带段列表；SRv6 BE 场景可能没有该扩展头。"
+   },
+   {
+    "name": "IPv6 Header",
+    "bits": 320,
+    "cn": "内层 IPv6 首部",
+    "desc": "内层 IPv6 首部。"
+   },
+   {
+    "name": "TCP/UDP Header",
+    "variable": true,
+    "cn": "传输层首部",
+    "desc": "TCP 或 UDP 首部。"
+   },
+   {
+    "name": "Payload",
+    "variable": true,
+    "cn": "负载",
+    "desc": "上层业务数据。"
+   }
+  ]
+ },
+ "5.23.2.3": {
+  "summary": "BGP L3VPNv4 over SRv6 场景的转发报文封装：外层 IPv6 携带 SRH，内层为私网 IPv4 报文。",
+  "replace": true,
+  "fields": [
+   {
+    "name": "Ethernet Header",
+    "bits": 112,
+    "cn": "以太头",
+    "desc": "外层以太网首部。"
+   },
+   {
+    "name": "IPv6 Header",
+    "bits": 320,
+    "cn": "IPv6 首部",
+    "desc": "外层 IPv6 首部，携带 SRv6 段路由信息。"
+   },
+   {
+    "name": "SRH",
+    "variable": true,
+    "cn": "SRH 扩展头",
+    "desc": "Segment Routing Header 扩展头，携带段列表；SRv6 BE 场景可能没有该扩展头。"
+   },
+   {
+    "name": "IPv4 Header",
+    "bits": 160,
+    "cn": "IPv4 首部",
+    "desc": "内层 IPv4 首部。"
+   },
+   {
+    "name": "TCP/UDP Header",
+    "variable": true,
+    "cn": "传输层首部",
+    "desc": "TCP 或 UDP 首部。"
+   },
+   {
+    "name": "Payload",
+    "variable": true,
+    "cn": "负载",
+    "desc": "上层业务数据。"
+   }
+  ]
+ },
+ "5.23.2.4": {
+  "summary": "EVPN L3VPNv4 over SRv6 场景的转发报文封装：外层 IPv6 携带 SRH，内层为以太帧加私网 IPv4 报文。",
+  "replace": true,
+  "fields": [
+   {
+    "name": "Ethernet Header",
+    "bits": 112,
+    "cn": "以太头",
+    "desc": "外层以太网首部。"
+   },
+   {
+    "name": "IPv6 Header",
+    "bits": 320,
+    "cn": "IPv6 首部",
+    "desc": "外层 IPv6 首部，携带 SRv6 段路由信息。"
+   },
+   {
+    "name": "SRH",
+    "variable": true,
+    "cn": "SRH 扩展头",
+    "desc": "Segment Routing Header 扩展头，携带段列表；SRv6 BE 场景可能没有该扩展头。"
+   },
+   {
+    "name": "Ethernet Header",
+    "bits": 112,
+    "cn": "内层以太头",
+    "desc": "内层以太网首部。"
+   },
+   {
+    "name": "IPv4 Header",
+    "bits": 160,
+    "cn": "IPv4 首部",
+    "desc": "内层 IPv4 首部。"
+   },
+   {
+    "name": "TCP/UDP Header",
+    "variable": true,
+    "cn": "传输层首部",
+    "desc": "TCP 或 UDP 首部。"
+   },
+   {
+    "name": "Payload",
+    "variable": true,
+    "cn": "负载",
+    "desc": "上层业务数据。"
+   }
+  ]
+ },
+ "5.23.2.5": {
+  "summary": "EVPN L3VPNv6 over SRv6 场景的转发报文封装：外层 IPv6 携带 SRH，内层为以太帧加私网 IPv6 报文。",
+  "replace": true,
+  "fields": [
+   {
+    "name": "Ethernet Header",
+    "bits": 112,
+    "cn": "以太头",
+    "desc": "外层以太网首部。"
+   },
+   {
+    "name": "IPv6 Header",
+    "bits": 320,
+    "cn": "IPv6 首部",
+    "desc": "外层 IPv6 首部，携带 SRv6 段路由信息。"
+   },
+   {
+    "name": "SRH",
+    "variable": true,
+    "cn": "SRH 扩展头",
+    "desc": "Segment Routing Header 扩展头，携带段列表；SRv6 BE 场景可能没有该扩展头。"
+   },
+   {
+    "name": "Ethernet Header",
+    "bits": 112,
+    "cn": "内层以太头",
+    "desc": "内层以太网首部。"
+   },
+   {
+    "name": "IPv6 Header",
+    "bits": 320,
+    "cn": "内层 IPv6 首部",
+    "desc": "内层 IPv6 首部。"
+   },
+   {
+    "name": "TCP/UDP Header",
+    "variable": true,
+    "cn": "传输层首部",
+    "desc": "TCP 或 UDP 首部。"
+   },
+   {
+    "name": "Payload",
+    "variable": true,
+    "cn": "负载",
+    "desc": "上层业务数据。"
+   }
+  ]
+ },
+ "5.23.2.6": {
+  "summary": "EVPN VPWS over SRv6 场景的转发报文封装：外层 IPv6 携带 SRH，内层为用户侧以太帧。",
+  "replace": true,
+  "fields": [
+   {
+    "name": "Ethernet Header",
+    "bits": 112,
+    "cn": "以太头",
+    "desc": "外层以太网首部。"
+   },
+   {
+    "name": "IPv6 Header",
+    "bits": 320,
+    "cn": "IPv6 首部",
+    "desc": "外层 IPv6 首部，携带 SRv6 段路由信息。"
+   },
+   {
+    "name": "SRH",
+    "variable": true,
+    "cn": "SRH 扩展头",
+    "desc": "Segment Routing Header 扩展头，携带段列表；SRv6 BE 场景可能没有该扩展头。"
+   },
+   {
+    "name": "Ethernet Header",
+    "bits": 112,
+    "cn": "内层以太头",
+    "desc": "内层以太网首部。"
+   },
+   {
+    "name": "Payload",
+    "variable": true,
+    "cn": "负载",
+    "desc": "上层业务数据。"
+   }
+  ]
+ },
+ "5.23.2.7": {
+  "summary": "EVPN VPLS over SRv6 场景的转发报文封装：外层 IPv6 携带 SRH，内层为用户侧以太帧。",
+  "replace": true,
+  "fields": [
+   {
+    "name": "Ethernet Header",
+    "bits": 112,
+    "cn": "以太头",
+    "desc": "外层以太网首部。"
+   },
+   {
+    "name": "IPv6 Header",
+    "bits": 320,
+    "cn": "IPv6 首部",
+    "desc": "外层 IPv6 首部，携带 SRv6 段路由信息。"
+   },
+   {
+    "name": "SRH",
+    "variable": true,
+    "cn": "SRH 扩展头",
+    "desc": "Segment Routing Header 扩展头，携带段列表；SRv6 BE 场景可能没有该扩展头。"
+   },
+   {
+    "name": "Ethernet Header",
+    "bits": 112,
+    "cn": "内层以太头",
+    "desc": "内层以太网首部。"
+   },
+   {
+    "name": "Payload",
+    "variable": true,
+    "cn": "负载",
+    "desc": "上层业务数据。"
+   }
+  ]
+ },
+ "dropAll": [
+  "PDU",
+  "Header",
+  "Common Header",
+  "V",
+  "payload",
+  "MSTP",
+  "RSTP/MSTP Extension",
+  "(two octets)",
+  "new IP header",
+  "UDP TP header",
+  "L2TP TP header",
+  "PPP header",
+  "original header",
+  "Data +",
+  "Source ID",
+  "Specific",
+  "Payload Header",
+  "Type        8",
+  "Value        Vel",
+  "[optional TLV End TLV(0)",
+  "V V",
+  "[optional TLV End TLV(0"
+ ],
+ "1.1.2": {
+  "fields": [
+   {
+    "name": "帧间隙至少",
+    "rename": "帧间隙",
+    "variable": true,
+    "value": "至少 12 字节"
+   }
+  ],
+  "append": false
+ },
+ "1.1.3": {
+  "fields": [
+   {
+    "name": "帧间隙至少",
+    "rename": "帧间隙",
+    "variable": true,
+    "value": "至少 12 字节"
+   }
+  ],
+  "append": false
+ },
+ "1.7": {
+  "fields": [
+   {
+    "name": "Data",
+    "variable": true,
+    "cn": "数据",
+    "desc": "帧的数据字段。"
+   },
+   {
+    "name": "Frame Check Sequence",
+    "bits": 16,
+    "cn": "帧校验序列",
+    "desc": "帧校验序列。"
+   }
+  ],
+  "append": false
+ },
+ "1.8.1": {
+  "fields": [
+   {
+    "name": "payload",
+    "rename": "Payload",
+    "bits": 384,
+    "cn": "信元净荷",
+    "desc": "ATM 信元净荷，固定 48 字节。"
+   }
+  ],
+  "append": false
+ },
+ "1.9": {
+  "fields": [
+   {
+    "name": "FCS",
+    "bits": 32,
+    "cn": "帧校验序列",
+    "desc": "帧校验序列。"
+   }
+  ],
+  "append": false
+ },
+ "1.10": {
+  "fields": [
+   {
+    "name": "serviceDataUnit(n bytes)",
+    "rename": "Service Data Unit",
+    "variable": true,
+    "cn": "服务数据单元",
+    "desc": "RPR 帧承载的服务数据单元，长度可变。"
+   }
+  ],
+  "append": false
+ },
+ "1.15": {
+  "fields": [
+   {
+    "name": "DMAC",
+    "bits": 48,
+    "cn": "目的 MAC 地址",
+    "desc": "目的 MAC 地址。"
+   },
+   {
+    "name": "SMAC",
+    "bits": 48,
+    "cn": "源 MAC 地址",
+    "desc": "源 MAC 地址。"
+   },
+   {
+    "name": "DSAP",
+    "bits": 8,
+    "cn": "目的服务访问点",
+    "desc": "目的服务访问点，GVRP 固定为 0x42。"
+   },
+   {
+    "name": "SSAP",
+    "bits": 8,
+    "cn": "源服务访问点",
+    "desc": "源服务访问点，GVRP 固定为 0x42。"
+   },
+   {
+    "name": "Ctrl",
+    "bits": 8,
+    "cn": "控制字段",
+    "desc": "控制字段，固定为 0x03。"
+   },
+   {
+    "name": "PDU",
+    "variable": true,
+    "cn": "GVRP PDU",
+    "desc": "GVRP 协议数据单元，长度可变。"
+   }
+  ],
+  "append": false
+ },
+ "2.3.2": {
+  "fields": [
+   {
+    "name": "Control word ( Optional )",
+    "rename": "Control Word",
+    "variable": true,
+    "cn": "控制字",
+    "desc": "可选的控制字，长度可变。"
+   }
+  ],
+  "append": false
+ },
+ "2.3.3": {
+  "fields": [
+   {
+    "name": "Optional Sequence Number",
+    "variable": true,
+    "cn": "可选序列号",
+    "desc": "可选的序列号字段，长度可变。"
+   }
+  ],
+  "append": false
+ },
+ "2.3.5": {
+  "fields": [
+   {
+    "name": "Optional Sequence Number",
+    "variable": true,
+    "cn": "可选序列号",
+    "desc": "可选的序列号字段，长度可变。"
+   }
+  ],
+  "append": false
+ },
+ "3.3.5": {
+  "fields": [
+   {
+    "name": "unused",
+    "bits": 32,
+    "cn": "未使用",
+    "desc": "未使用字段，发送时置 0。"
+   }
+  ],
+  "append": false
+ },
+ "3.4.3": {
+  "fields": [
+   {
+    "name": "As much of invoking packet as possible without the ICMPv6 packet exceeding the minimum IPv6 MTU",
+    "rename": "Invoking Packet",
+    "variable": true,
+    "cn": "触发报文",
+    "desc": "尽可能多地携带触发该报文的原始报文内容，但不超过 IPv6 最小 MTU。"
+   },
+   {
+    "name": "As much of invoking packet, exceeding the minimum IPv6 MTU",
+    "rename": "Invoking Packet",
+    "variable": true,
+    "cn": "触发报文",
+    "desc": "尽可能多地携带触发该报文的原始报文内容，但不超过 IPv6 最小 MTU。"
+   }
+  ],
+  "append": false
+ },
+ "3.4.5": {
+  "fields": [
+   {
+    "name": "As much of invoking packet as possible without the ICMPv6 packet exceeding the minimum IPv6 MTU",
+    "rename": "Invoking Packet",
+    "variable": true,
+    "cn": "触发报文",
+    "desc": "尽可能多地携带触发该报文的原始报文内容，但不超过 IPv6 最小 MTU。"
+   },
+   {
+    "name": "As much of invoking packet, exceeding the minimum IPv6 MTU",
+    "rename": "Invoking Packet",
+    "variable": true,
+    "cn": "触发报文",
+    "desc": "尽可能多地携带触发该报文的原始报文内容，但不超过 IPv6 最小 MTU。"
+   },
+   {
+    "name": "As much of invoking packet",
+    "rename": "Invoking Packet",
+    "variable": true,
+    "cn": "触发报文",
+    "desc": "尽可能多地携带触发该报文的原始报文内容，但不超过 IPv6 最小 MTU。"
+   }
+  ],
+  "append": false
+ },
+ "3.4.6": {
+  "fields": [
+   {
+    "name": "As much of invoking packet as possible without the ICMPv6 packet exceeding the minimum IPv6 MTU",
+    "rename": "Invoking Packet",
+    "variable": true,
+    "cn": "触发报文",
+    "desc": "尽可能多地携带触发该报文的原始报文内容，但不超过 IPv6 最小 MTU。"
+   },
+   {
+    "name": "As much of invoking packet, exceeding the minimum IPv6 MTU",
+    "rename": "Invoking Packet",
+    "variable": true,
+    "cn": "触发报文",
+    "desc": "尽可能多地携带触发该报文的原始报文内容，但不超过 IPv6 最小 MTU。"
+   }
+  ],
+  "append": false
+ },
+ "3.4.7": {
+  "fields": [
+   {
+    "name": "As much of invoking packet as possible without the ICMPv6 packet exceeding the minimum IPv6 MTU",
+    "rename": "Invoking Packet",
+    "variable": true,
+    "cn": "触发报文",
+    "desc": "尽可能多地携带触发该报文的原始报文内容，但不超过 IPv6 最小 MTU。"
+   },
+   {
+    "name": "As much of invoking packet, exceeding the minimum IPv6 MTU",
+    "rename": "Invoking Packet",
+    "variable": true,
+    "cn": "触发报文",
+    "desc": "尽可能多地携带触发该报文的原始报文内容，但不超过 IPv6 最小 MTU。"
+   }
+  ],
+  "append": false
+ },
+ "3.5.3": {
+  "fields": [
+   {
+    "name": "Source Address (N)",
+    "variable": true,
+    "cn": "源地址",
+    "desc": "组播源地址列表，每个 4 字节。"
+   }
+  ],
+  "append": false
+ },
+ "3.7.3": {
+  "fields": [
+   {
+    "name": "C",
+    "bits": 1,
+    "cn": "Critical",
+    "desc": "Critical 比特。"
+   }
+  ],
+  "append": false
+ },
+ "3.12.2": {
+  "fields": [
+   {
+    "name": "Maximum Response Code",
+    "bits": 8,
+    "cn": "最大响应码",
+    "desc": "最大响应延迟，单位为毫秒。"
+   }
+  ],
+  "append": false
+ },
+ "3.12.3": {
+  "fields": [
+   {
+    "name": "Nr of Mcast Address Records (M)",
+    "bits": 16,
+    "cn": "组播地址记录数",
+    "desc": "报文中携带的组播地址记录数量。"
+   }
+  ],
+  "append": false
+ },
+ "3.13.3": {
+  "fields": [
+   {
+    "name": "M",
+    "bits": 1,
+    "cn": "More",
+    "desc": "More 比特，置 1 表示后续还有 DD 报文。"
+   },
+   {
+    "name": "MS",
+    "bits": 1,
+    "cn": "Master/Slave",
+    "desc": "主从标志。"
+   }
+  ],
+  "append": false
+ },
+ "3.13.5": {
+  "fields": [
+   {
+    "name": "LSAs",
+    "variable": true,
+    "cn": "LSA 列表",
+    "desc": "链路状态通告列表，长度可变。"
+   }
+  ],
+  "append": false
+ },
+ "3.14.3": {
+  "fields": [
+   {
+    "name": "M",
+    "bits": 1,
+    "cn": "More",
+    "desc": "More 比特，置 1 表示后续还有 DD 报文。"
+   },
+   {
+    "name": "M/S",
+    "bits": 1,
+    "cn": "Master/Slave",
+    "desc": "主从标志。"
+   }
+  ],
+  "append": false
+ },
+ "3.14.6": {
+  "fields": [
+   {
+    "name": "LSA Headers",
+    "variable": true,
+    "cn": "LSA 首部列表",
+    "desc": "链路状态通告首部列表，长度可变。"
+   }
+  ],
+  "append": false
+ },
+ "3.18.1": {
+  "fields": [
+   {
+    "name": "Traffic Class",
+    "bits": 8,
+    "cn": "流量类别",
+    "desc": "流量类别。"
+   },
+   {
+    "name": "Flow Label",
+    "bits": 20,
+    "cn": "流标签",
+    "desc": "流标签。"
+   },
+   {
+    "name": "Payload Length",
+    "bits": 16,
+    "cn": "有效载荷长度",
+    "desc": "有效载荷长度。"
+   },
+   {
+    "name": "Source Address",
+    "bits": 128,
+    "cn": "源地址",
+    "desc": "源 IPv6 地址。"
+   },
+   {
+    "name": "Destination Address",
+    "bits": 128,
+    "cn": "目的地址",
+    "desc": "目的 IPv6 地址。"
+   },
+   {
+    "name": "DOH",
+    "variable": true,
+    "cn": "目的选项扩展头",
+    "desc": "目的选项扩展头，长度可变。"
+   }
+  ],
+  "append": false
+ },
+ "4.3.2": {
+  "fields": [
+   {
+    "name": "Chunk Flags",
+    "bits": 8,
+    "cn": "块标志",
+    "desc": "块标志位，用法由块类型决定。"
+   }
+  ],
+  "append": false
+ },
+ "4.3.3": {
+  "fields": [
+   {
+    "name": "Chunk Flags",
+    "bits": 8,
+    "cn": "块标志",
+    "desc": "块标志位，用法由块类型决定。"
+   }
+  ],
+  "append": false
+ },
+ "4.3.4": {
+  "fields": [
+   {
+    "name": "Chunk Flags",
+    "bits": 8,
+    "cn": "块标志",
+    "desc": "块标志位，用法由块类型决定。"
+   }
+  ],
+  "append": false
+ },
+ "4.3.5": {
+  "fields": [
+   {
+    "name": "Chunk Flags",
+    "bits": 8,
+    "cn": "块标志",
+    "desc": "块标志位，用法由块类型决定。"
+   }
+  ],
+  "append": false
+ },
+ "4.3.6": {
+  "fields": [
+   {
+    "name": "Chunk Flags",
+    "bits": 8,
+    "cn": "块标志",
+    "desc": "块标志位，用法由块类型决定。"
+   }
+  ],
+  "append": false
+ },
+ "4.3.7": {
+  "fields": [
+   {
+    "name": "Chunk Flags",
+    "bits": 8,
+    "cn": "块标志",
+    "desc": "块标志位，用法由块类型决定。"
+   }
+  ],
+  "append": false
+ },
+ "4.3.8": {
+  "fields": [
+   {
+    "name": "Chunk Flags",
+    "bits": 8,
+    "cn": "块标志",
+    "desc": "块标志位，用法由块类型决定。"
+   }
+  ],
+  "append": false
+ },
+ "4.3.9": {
+  "fields": [
+   {
+    "name": "Chunk Flags",
+    "bits": 8,
+    "cn": "块标志",
+    "desc": "块标志位，用法由块类型决定。"
+   }
+  ],
+  "append": false
+ },
+ "4.3.10": {
+  "fields": [
+   {
+    "name": "Chunk Flags",
+    "bits": 8,
+    "cn": "块标志",
+    "desc": "块标志位，用法由块类型决定。"
+   }
+  ],
+  "append": false
+ },
+ "4.3.11": {
+  "fields": [
+   {
+    "name": "Chunk Flags",
+    "bits": 8,
+    "cn": "块标志",
+    "desc": "块标志位，用法由块类型决定。"
+   }
+  ],
+  "append": false
+ },
+ "4.3.12": {
+  "fields": [
+   {
+    "name": "Chunk Flags",
+    "bits": 8,
+    "cn": "块标志",
+    "desc": "块标志位，用法由块类型决定。"
+   }
+  ],
+  "append": false
+ },
+ "4.3.13": {
+  "fields": [
+   {
+    "name": "Chunk Flags",
+    "bits": 8,
+    "cn": "块标志",
+    "desc": "块标志位，用法由块类型决定。"
+   }
+  ],
+  "append": false
+ },
+ "4.3.14": {
+  "fields": [
+   {
+    "name": "Chunk Flags",
+    "bits": 8,
+    "cn": "块标志",
+    "desc": "块标志位，用法由块类型决定。"
+   }
+  ],
+  "append": false
+ },
+ "5.1.9": {
+  "fields": [
+   {
+    "name": "One or more TLVs",
+    "variable": true,
+    "cn": "TLV 列表",
+    "desc": "一个或多个 TLV，长度可变。"
+   }
+  ],
+  "append": false
+ },
+ "5.1.10": {
+  "fields": [
+   {
+    "name": "ManagementTLV",
+    "variable": true,
+    "cn": "管理 TLV",
+    "desc": "管理 TLV，长度可变。"
+   }
+  ],
+  "append": false
+ },
+ "5.3.4": {
+  "fields": [
+   {
+    "name": "Error code",
+    "bits": 8,
+    "cn": "错误码",
+    "desc": "BGP 错误码。"
+   }
+  ],
+  "append": false
+ },
+ "5.3.5": {
+  "fields": [
+   {
+    "name": "Marker",
+    "bits": 128,
+    "cn": "标记",
+    "desc": "BGP 报文头标记字段，16 字节。"
+   }
+  ],
+  "append": false
+ },
+ "5.11": {
+  "fields": [
+   {
+    "name": "Flow ID Ext",
+    "variable": true,
+    "cn": "流标识扩展",
+    "desc": "流标识扩展字段，长度可变。"
+   },
+   {
+    "name": "DIP Mask",
+    "variable": true,
+    "cn": "目的地址掩码",
+    "desc": "目的地址掩码，长度可变。"
+   },
+   {
+    "name": "SIP Mask",
+    "variable": true,
+    "cn": "源地址掩码",
+    "desc": "源地址掩码，长度可变。"
+   }
+  ],
+  "append": false
+ },
+ "5.12": {
+  "fields": [
+   {
+    "name": "Ns(opt)",
+    "bits": 16,
+    "cn": "发送序列号",
+    "desc": "可选的发送序列号。"
+   },
+   {
+    "name": "Nr(opt)",
+    "bits": 16,
+    "cn": "接收序列号",
+    "desc": "可选的接收序列号。"
+   }
+  ],
+  "append": false
+ },
+ "5.15.3": {
+  "fields": [
+   {
+    "name": "Flow_Sequence",
+    "bits": 32,
+    "cn": "流序列号",
+    "desc": "流记录序列号。"
+   },
+   {
+    "name": "Source ID",
+    "bits": 32,
+    "cn": "源标识",
+    "desc": "源标识。"
+   }
+  ],
+  "append": false
+ },
+ "5.16": {
+  "fields": [
+   {
+    "name": "n samples",
+    "rename": "Number of Samples",
+    "bits": 32,
+    "cn": "样本数量",
+    "desc": "报文中携带的样本数量。"
+   },
+   {
+    "name": "n records",
+    "rename": "Number of Records",
+    "bits": 32,
+    "cn": "记录数量",
+    "desc": "样本中携带的记录数量。"
+   }
+  ],
+  "append": false
+ },
+ "5.17": {
+  "fields": [
+   {
+    "name": "Length",
+    "bits": 8,
+    "cn": "长度",
+    "desc": "Route Type Specific 字段的长度，单位为字节。"
+   },
+   {
+    "name": "Route type specific",
+    "variable": true,
+    "cn": "路由类型特定信息",
+    "desc": "MVPN 路由信息，不同类型的路由内容不同，长度可变。"
+   }
+  ],
+  "append": false
+ }
+}
