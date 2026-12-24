@@ -305,7 +305,7 @@ export function Viewport(props: ViewportProps) {
               {threeD && (
                 <>
                   <p className="viewport__hint-mouse">拖拽 旋转 · 滚轮 缩放 · 右键 平移 · 双击 复位</p>
-                  <p className="viewport__hint-touch">横向拖动 旋转 · 纵向滑动 滚动页面</p>
+                  <p className="viewport__hint-touch">横向拖动 旋转 · 纵向滑动 滚动页面 · 双指缩放</p>
                 </>
               )}
               <p>聚焦后 {keyHint}</p>

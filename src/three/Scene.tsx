@@ -99,9 +99,10 @@ function CameraRig({ bounds, view, resetNonce, reducedMotion }: CameraRigProps) 
     instance.minDistance = 3;
     instance.maxDistance = 220;
     instance.maxPolarAngle = Math.PI / 2 - 0.03;
-    // 触屏设备：纵向滑动应滚动页面，横向拖动才旋转视角
+    // 触屏设备：单指纵向滑动交给页面滚动，横向拖动旋转，双指手势缩放相机
     if (window.matchMedia('(pointer: coarse)').matches) {
-      instance.enableZoom = false;
+      instance.enableZoom = true;
+      instance.zoomSpeed = 0.7;
       gl.domElement.style.touchAction = 'pan-y';
     }
     const onStart = () => {
